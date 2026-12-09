@@ -1,0 +1,3621 @@
+{
+  ".agents/skills/analytics/evals/evals.json": {
+    "mtime": 1796805204.972,
+    "seen": 1796805438.0464873,
+    "ast_hash": "cba960d71e140dd5ce08764bbea1e0d0",
+    "semantic_hash": "cba960d71e140dd5ce08764bbea1e0d0",
+    "ast_empty": true
+  },
+  ".agents/skills/content-strategy/evals/evals.json": {
+    "mtime": 1796805205.085,
+    "seen": 1796805438.046495,
+    "ast_hash": "dd696bdf35c396fab41a68e43f7e76af",
+    "semantic_hash": "dd696bdf35c396fab41a68e43f7e76af",
+    "ast_empty": true
+  },
+  ".agents/skills/customer-research/evals/evals.json": {
+    "mtime": 1796805205.188,
+    "seen": 1796805438.0464985,
+    "ast_hash": "e4ea8f30a271151d129ddd097846063a",
+    "semantic_hash": "e4ea8f30a271151d129ddd097846063a",
+    "ast_empty": true
+  },
+  ".agents/skills/marketing-loops/evals/evals.json": {
+    "mtime": 1796805205.284,
+    "seen": 1796805438.0465004,
+    "ast_hash": "d3a2fd8c6d71932334f1719da31ea81c",
+    "semantic_hash": "d3a2fd8c6d71932334f1719da31ea81c",
+    "ast_empty": true
+  },
+  ".agents/skills/marketing-plan/evals/evals.json": {
+    "mtime": 1796805205.476,
+    "seen": 1796805438.046502,
+    "ast_hash": "1fef674d6a4690101ec7d8044a36faa8",
+    "semantic_hash": "1fef674d6a4690101ec7d8044a36faa8",
+    "ast_empty": true
+  },
+  ".agents/skills/onboarding/evals/evals.json": {
+    "mtime": 1796805205.782,
+    "seen": 1796805438.046504,
+    "ast_hash": "77d47edd3a001f1b129b157af6fe6128",
+    "semantic_hash": "77d47edd3a001f1b129b157af6fe6128",
+    "ast_empty": true
+  },
+  ".agents/skills/product-marketing/evals/evals.json": {
+    "mtime": 1796805205.897,
+    "seen": 1796805438.046506,
+    "ast_hash": "f954ca177c3ba0164a2644ab7b4528c6",
+    "semantic_hash": "f954ca177c3ba0164a2644ab7b4528c6",
+    "ast_empty": true
+  },
+  ".agents/skills/referrals/evals/evals.json": {
+    "mtime": 1796805205.966,
+    "seen": 1796805438.0465078,
+    "ast_hash": "10ce1302311dd86d9cbd2c6798710e11",
+    "semantic_hash": "10ce1302311dd86d9cbd2c6798710e11",
+    "ast_empty": true
+  },
+  ".agents/skills/seo-audit/evals/evals.json": {
+    "mtime": 1796805206.124,
+    "seen": 1796805438.046509,
+    "ast_hash": "adbfd10d330fa3d4ad36fdb100df4850",
+    "semantic_hash": "adbfd10d330fa3d4ad36fdb100df4850",
+    "ast_empty": true
+  },
+  ".agents/skills/social/evals/evals.json": {
+    "mtime": 1796805206.297,
+    "seen": 1796805438.0465107,
+    "ast_hash": "76b9473c7d309730836573cdab27d0e6",
+    "semantic_hash": "76b9473c7d309730836573cdab27d0e6",
+    "ast_empty": true
+  },
+  ".claude/launch.json": {
+    "mtime": 1796805206.586,
+    "seen": 1796805438.0465121,
+    "ast_hash": "b4228aeaf0593079419ba596d4ec217a",
+    "semantic_hash": "b4228aeaf0593079419ba596d4ec217a",
+    "ast_empty": true
+  },
+  ".claude/settings.json": {
+    "mtime": 1796805355.514,
+    "seen": 1796805438.0465147,
+    "ast_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
+    "semantic_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
+    "ast_empty": true
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1796805206.65,
+    "seen": 1796805438.0465167,
+    "ast_hash": "c3a94a676c7479d7548d99cf9d7a34b1",
+    "semantic_hash": "c3a94a676c7479d7548d99cf9d7a34b1"
+  },
+  ".github/workflows/firebase-app-ci.yml": {
+    "mtime": 1796805206.665,
+    "seen": 1796805438.0466168,
+    "ast_hash": "4dc55779cccace8a811fb205ea360d8a",
+    "semantic_hash": "4dc55779cccace8a811fb205ea360d8a"
+  },
+  ".github/workflows/firebase-cleanup.yml": {
+    "mtime": 1796805206.678,
+    "seen": 1796805438.046664,
+    "ast_hash": "8106754d0050b3bf0519c1daffbd36c1",
+    "semantic_hash": "8106754d0050b3bf0519c1daffbd36c1"
+  },
+  ".github/workflows/firebase-deploy.yml": {
+    "mtime": 1796805206.691,
+    "seen": 1796805438.0467045,
+    "ast_hash": "0e4b9caafc2bf7f92c21cf33e5a5b18f",
+    "semantic_hash": "0e4b9caafc2bf7f92c21cf33e5a5b18f"
+  },
+  ".omc/state/idle-notif-cooldown.json": {
+    "mtime": 1796805206.969,
+    "seen": 1796805438.0467434,
+    "ast_hash": "d3b5debaf0266644b11652cd35f8266a",
+    "semantic_hash": "d3b5debaf0266644b11652cd35f8266a",
+    "ast_empty": true
+  },
+  ".omc/state/sessions/24421918-5e57-4003-b879-9382adaf4980/pre-tool-advisory-throttle.json": {
+    "mtime": 1796805207.041,
+    "seen": 1796805438.0467448,
+    "ast_hash": "076c8011187a7b78d08dd47fcb6f21f9",
+    "semantic_hash": "076c8011187a7b78d08dd47fcb6f21f9",
+    "ast_empty": true
+  },
+  ".omc/state/sessions/24421918-5e57-4003-b879-9382adaf4980/session-started.json": {
+    "mtime": 1796805207.057,
+    "seen": 1796805438.0467467,
+    "ast_hash": "46cc545165d5eaf4e2138f6e3504b6bb",
+    "semantic_hash": "46cc545165d5eaf4e2138f6e3504b6bb",
+    "ast_empty": true
+  },
+  ".omc/state/sessions/24421918-5e57-4003-b879-9382adaf4980/subagent-tracking-state.json": {
+    "mtime": 1796805207.07,
+    "seen": 1796805438.0467486,
+    "ast_hash": "c8bb71c109b0edeadcbc26fd4ccc4b14",
+    "semantic_hash": "c8bb71c109b0edeadcbc26fd4ccc4b14",
+    "ast_empty": true
+  },
+  "data/facts/kbo-history-b.json": {
+    "mtime": 1796805207.435,
+    "seen": 1796805438.0467505,
+    "ast_hash": "b451ed4837b84e4ad10251f9081b48d6",
+    "semantic_hash": "b451ed4837b84e4ad10251f9081b48d6",
+    "ast_empty": true
+  },
+  "docker-compose.yml": {
+    "mtime": 1796805207.625,
+    "seen": 1796805438.046752,
+    "ast_hash": "fc353307f5bc88cc6bd3bf178fdbf56c",
+    "semantic_hash": "fc353307f5bc88cc6bd3bf178fdbf56c"
+  },
+  "eslint.config.mjs": {
+    "mtime": 1796805207.873,
+    "seen": 1796805438.046784,
+    "ast_hash": "fecb81afff1a8359484f84a8e05118ef",
+    "semantic_hash": "fecb81afff1a8359484f84a8e05118ef"
+  },
+  "firebase-app/.omc/state/sessions/24421918-5e57-4003-b879-9382adaf4980/pre-tool-advisory-throttle.json": {
+    "mtime": 1796805208.003,
+    "seen": 1796805438.0468137,
+    "ast_hash": "6837436bf4b7604ba0a46b04b7ddf588",
+    "semantic_hash": "6837436bf4b7604ba0a46b04b7ddf588",
+    "ast_empty": true
+  },
+  "firebase-app/admin/admin.css": {
+    "mtime": 1796805208.055,
+    "seen": 1796805438.0468156,
+    "ast_hash": "db454983321f4740d79633dcfd5fabc8",
+    "semantic_hash": "db454983321f4740d79633dcfd5fabc8",
+    "ast_empty": true
+  },
+  "firebase-app/admin/main.tsx": {
+    "mtime": 1796805208.087,
+    "seen": 1796805438.0468175,
+    "ast_hash": "fd97339783b34b8defd891e6c10d912c",
+    "semantic_hash": "fd97339783b34b8defd891e6c10d912c"
+  },
+  "firebase-app/apps-in-toss.config.ts": {
+    "mtime": 1796805208.098,
+    "seen": 1796805438.046859,
+    "ast_hash": "6362f71176066f4c73fdd074f525331d",
+    "semantic_hash": "6362f71176066f4c73fdd074f525331d"
+  },
+  "firebase-app/docs/usage-measured.json": {
+    "mtime": 1796805208.572,
+    "seen": 1796805438.0468936,
+    "ast_hash": "64600cf8a5e3aad51e30ebd0b18b7eaa",
+    "semantic_hash": "64600cf8a5e3aad51e30ebd0b18b7eaa",
+    "ast_empty": true
+  },
+  "firebase-app/docs/usage-transfer.json": {
+    "mtime": 1796805208.602,
+    "seen": 1796805438.0468953,
+    "ast_hash": "31bcaa8eda217272886c68f4f7e63fc8",
+    "semantic_hash": "31bcaa8eda217272886c68f4f7e63fc8",
+    "ast_empty": true
+  },
+  "firebase-app/eslint.config.js": {
+    "mtime": 1796805208.628,
+    "seen": 1796805438.046897,
+    "ast_hash": "6e2dfba0af712558d42e86b4495a734d",
+    "semantic_hash": "6e2dfba0af712558d42e86b4495a734d"
+  },
+  "firebase-app/firebase.json": {
+    "mtime": 1796805208.642,
+    "seen": 1796805438.0469308,
+    "ast_hash": "a33b5388d25267554899bdce5fc3f46a",
+    "semantic_hash": "a33b5388d25267554899bdce5fc3f46a",
+    "ast_empty": true
+  },
+  "firebase-app/firestore.indexes.json": {
+    "mtime": 1796805208.662,
+    "seen": 1796805438.0469327,
+    "ast_hash": "26fcc53bcd6466db6e848e9ca7ac0c05",
+    "semantic_hash": "26fcc53bcd6466db6e848e9ca7ac0c05",
+    "ast_empty": true
+  },
+  "firebase-app/ops/admin-cli.mjs": {
+    "mtime": 1796805208.745,
+    "seen": 1796805438.0469344,
+    "ast_hash": "161ccf58c3934b8250f0619a7d8efb47",
+    "semantic_hash": "161ccf58c3934b8250f0619a7d8efb47"
+  },
+  "firebase-app/ops/admin.d.mts": {
+    "mtime": 1796805208.769,
+    "seen": 1796805438.046985,
+    "ast_hash": "28733fcea4bd348b46a778c5afdd1ef4",
+    "semantic_hash": "28733fcea4bd348b46a778c5afdd1ef4"
+  },
+  "firebase-app/ops/admin.mjs": {
+    "mtime": 1796805208.787,
+    "seen": 1796805438.0470326,
+    "ast_hash": "5f00cb60b44683483bf21646603e3903",
+    "semantic_hash": "5f00cb60b44683483bf21646603e3903"
+  },
+  "firebase-app/ops/cleanup-cli.mjs": {
+    "mtime": 1796805208.801,
+    "seen": 1796805438.0470705,
+    "ast_hash": "2c39392ab97d117e437095ad2b40e960",
+    "semantic_hash": "2c39392ab97d117e437095ad2b40e960"
+  },
+  "firebase-app/ops/cleanup.d.mts": {
+    "mtime": 1796805208.815,
+    "seen": 1796805438.0471084,
+    "ast_hash": "d899cf54e35daa06db27281a5edfa8f4",
+    "semantic_hash": "d899cf54e35daa06db27281a5edfa8f4"
+  },
+  "firebase-app/ops/cleanup.mjs": {
+    "mtime": 1796805208.83,
+    "seen": 1796805438.0471454,
+    "ast_hash": "73860fed7026d5145e8f088659cabd6f",
+    "semantic_hash": "73860fed7026d5145e8f088659cabd6f"
+  },
+  "firebase-app/ops/guardian.d.mts": {
+    "mtime": 1796805208.846,
+    "seen": 1796805438.0471828,
+    "ast_hash": "a27a529d9db633fa29df781732207eac",
+    "semantic_hash": "a27a529d9db633fa29df781732207eac"
+  },
+  "firebase-app/ops/guardian.mjs": {
+    "mtime": 1796805208.86,
+    "seen": 1796805438.04722,
+    "ast_hash": "7c42300ea10d991bf81e7a186412f98a",
+    "semantic_hash": "7c42300ea10d991bf81e7a186412f98a"
+  },
+  "firebase-app/ops/invite.d.mts": {
+    "mtime": 1796805208.875,
+    "seen": 1796805438.0472584,
+    "ast_hash": "2b1f2e3820fdeccce5fc27ad7fc8b6a3",
+    "semantic_hash": "2b1f2e3820fdeccce5fc27ad7fc8b6a3"
+  },
+  "firebase-app/ops/invite.mjs": {
+    "mtime": 1796805208.889,
+    "seen": 1796805438.0472958,
+    "ast_hash": "786a6ad67c7a7afd830a3cb08665a71d",
+    "semantic_hash": "786a6ad67c7a7afd830a3cb08665a71d"
+  },
+  "firebase-app/ops/kbo.d.mts": {
+    "mtime": 1796805208.904,
+    "seen": 1796805438.0473342,
+    "ast_hash": "14f1ae523d56bb8006a5622dbe635693",
+    "semantic_hash": "14f1ae523d56bb8006a5622dbe635693"
+  },
+  "firebase-app/ops/kbo.mjs": {
+    "mtime": 1796805208.92,
+    "seen": 1796805438.0473833,
+    "ast_hash": "c716a06c998e44931485f18950638724",
+    "semantic_hash": "c716a06c998e44931485f18950638724"
+  },
+  "firebase-app/ops/monthly.d.mts": {
+    "mtime": 1796805208.935,
+    "seen": 1796805438.0474215,
+    "ast_hash": "68ceb617694665dba6c1533527bfac4b",
+    "semantic_hash": "68ceb617694665dba6c1533527bfac4b"
+  },
+  "firebase-app/ops/monthly.mjs": {
+    "mtime": 1796805208.958,
+    "seen": 1796805438.0474591,
+    "ast_hash": "74a39811be2ce6f772203f823288fe95",
+    "semantic_hash": "74a39811be2ce6f772203f823288fe95"
+  },
+  "firebase-app/ops/news-seed.json": {
+    "mtime": 1796805208.972,
+    "seen": 1796805438.0474973,
+    "ast_hash": "598c547ba2614b329acfa4707ae93b74",
+    "semantic_hash": "598c547ba2614b329acfa4707ae93b74",
+    "ast_empty": true
+  },
+  "firebase-app/ops/news.d.mts": {
+    "mtime": 1796805208.988,
+    "seen": 1796805438.0474992,
+    "ast_hash": "f0bf247bf61bfca1bf385805f1189eef",
+    "semantic_hash": "f0bf247bf61bfca1bf385805f1189eef"
+  },
+  "firebase-app/ops/news.mjs": {
+    "mtime": 1796805209.007,
+    "seen": 1796805438.0475368,
+    "ast_hash": "bd615db6cd280459eb230c06d72d6282",
+    "semantic_hash": "bd615db6cd280459eb230c06d72d6282"
+  },
+  "firebase-app/ops/newsFeed.d.mts": {
+    "mtime": 1796805209.023,
+    "seen": 1796805438.0475745,
+    "ast_hash": "20108193d00a4eeabfe885f58544ef65",
+    "semantic_hash": "20108193d00a4eeabfe885f58544ef65"
+  },
+  "firebase-app/ops/newsFeed.mjs": {
+    "mtime": 1796805209.045,
+    "seen": 1796805438.047612,
+    "ast_hash": "dd527f7207c10a8d05181506c9ab09a4",
+    "semantic_hash": "dd527f7207c10a8d05181506c9ab09a4"
+  },
+  "firebase-app/ops/official.d.mts": {
+    "mtime": 1796805209.061,
+    "seen": 1796805438.0476487,
+    "ast_hash": "950b577d6f134f3f3bc82bc5bb933d74",
+    "semantic_hash": "950b577d6f134f3f3bc82bc5bb933d74"
+  },
+  "firebase-app/ops/official.mjs": {
+    "mtime": 1796805209.076,
+    "seen": 1796805438.0476856,
+    "ast_hash": "8d5bcd55668e098dff4ade61e6636471",
+    "semantic_hash": "8d5bcd55668e098dff4ade61e6636471"
+  },
+  "firebase-app/ops/squad.d.mts": {
+    "mtime": 1796805209.134,
+    "seen": 1796805438.0477226,
+    "ast_hash": "b19da06a01c28f7bc7fb769d729cf96a",
+    "semantic_hash": "b19da06a01c28f7bc7fb769d729cf96a"
+  },
+  "firebase-app/ops/squad.mjs": {
+    "mtime": 1796805209.15,
+    "seen": 1796805438.0477707,
+    "ast_hash": "554a75daae0559bed2e7546c36c7c669",
+    "semantic_hash": "554a75daae0559bed2e7546c36c7c669"
+  },
+  "firebase-app/package.json": {
+    "mtime": 1796805209.225,
+    "seen": 1796805438.0478072,
+    "ast_hash": "ce6136d89fb765029806ac462182c408",
+    "semantic_hash": "ce6136d89fb765029806ac462182c408"
+  },
+  "firebase-app/playwright.config.ts": {
+    "mtime": 1796805209.241,
+    "seen": 1796805438.0478415,
+    "ast_hash": "b1d98efdec68600f9369729b161e5c23",
+    "semantic_hash": "b1d98efdec68600f9369729b161e5c23"
+  },
+  "firebase-app/playwright.toss.config.ts": {
+    "mtime": 1796805209.255,
+    "seen": 1796805438.0478861,
+    "ast_hash": "33ba1c7fa771aa83fc68e226672ecf0c",
+    "semantic_hash": "33ba1c7fa771aa83fc68e226672ecf0c"
+  },
+  "firebase-app/public/sw.js": {
+    "mtime": 1796805209.446,
+    "seen": 1796805438.047927,
+    "ast_hash": "3f1401747334afd12b5fe11a91b34d38",
+    "semantic_hash": "3f1401747334afd12b5fe11a91b34d38"
+  },
+  "firebase-app/scripts/build-questions.mjs": {
+    "mtime": 1796805209.474,
+    "seen": 1796805438.0479672,
+    "ast_hash": "68db8de2424f6a07b5a641cd8c78a9f6",
+    "semantic_hash": "68db8de2424f6a07b5a641cd8c78a9f6"
+  },
+  "firebase-app/scripts/check-oauth-redirect.mjs": {
+    "mtime": 1796805209.488,
+    "seen": 1796805438.0480077,
+    "ast_hash": "4ae55bc7c91b5b89a343bb9d695a94d3",
+    "semantic_hash": "4ae55bc7c91b5b89a343bb9d695a94d3"
+  },
+  "firebase-app/scripts/check-pwa.mjs": {
+    "mtime": 1796805209.524,
+    "seen": 1796805438.0480464,
+    "ast_hash": "69257cf84347b3cb99914fc3633d9122",
+    "semantic_hash": "69257cf84347b3cb99914fc3633d9122"
+  },
+  "firebase-app/scripts/make-emblem.mjs": {
+    "mtime": 1796805209.541,
+    "seen": 1796805438.0480828,
+    "ast_hash": "7ab76dff97ca602e2d6c82ea753d4a41",
+    "semantic_hash": "7ab76dff97ca602e2d6c82ea753d4a41"
+  },
+  "firebase-app/scripts/make-history-questions.mjs": {
+    "mtime": 1796805209.557,
+    "seen": 1796805438.0481203,
+    "ast_hash": "8a7d98750ed2764275a00f4872c55fa9",
+    "semantic_hash": "8a7d98750ed2764275a00f4872c55fa9"
+  },
+  "firebase-app/scripts/make-icons.mjs": {
+    "mtime": 1796805209.573,
+    "seen": 1796805438.0481577,
+    "ast_hash": "3ffcff9e59c78075cf9f2f83a6f5824f",
+    "semantic_hash": "3ffcff9e59c78075cf9f2f83a6f5824f"
+  },
+  "firebase-app/scripts/make-stadium.mjs": {
+    "mtime": 1796805209.588,
+    "seen": 1796805438.0481956,
+    "ast_hash": "09f68f453dcd223b2f821a63fd88f0c0",
+    "semantic_hash": "09f68f453dcd223b2f821a63fd88f0c0"
+  },
+  "firebase-app/scripts/make-toss-logo.mjs": {
+    "mtime": 1796805209.603,
+    "seen": 1796805438.0482335,
+    "ast_hash": "be7651307bfc3244ea29d6d97a07831c",
+    "semantic_hash": "be7651307bfc3244ea29d6d97a07831c"
+  },
+  "firebase-app/scripts/make-toss-shots.mjs": {
+    "mtime": 1796805209.618,
+    "seen": 1796805438.0482712,
+    "ast_hash": "03e1d37f3b318e940451b2e68fbd6c92",
+    "semantic_hash": "03e1d37f3b318e940451b2e68fbd6c92"
+  },
+  "firebase-app/scripts/make-toss-video.mjs": {
+    "mtime": 1796805209.632,
+    "seen": 1796805438.0483081,
+    "ast_hash": "840af8d1393b461ff0946399b216bf9a",
+    "semantic_hash": "840af8d1393b461ff0946399b216bf9a"
+  },
+  "firebase-app/scripts/measure-transfer.mjs": {
+    "mtime": 1796805209.648,
+    "seen": 1796805438.0483449,
+    "ast_hash": "cdc5437220ca1a9eb169226750d5b244",
+    "semantic_hash": "cdc5437220ca1a9eb169226750d5b244"
+  },
+  "firebase-app/scripts/predeploy-check.d.mts": {
+    "mtime": 1796805209.662,
+    "seen": 1796805438.048383,
+    "ast_hash": "28cb7dcf0e287bdfd4f0a596236b4325",
+    "semantic_hash": "28cb7dcf0e287bdfd4f0a596236b4325"
+  },
+  "firebase-app/scripts/predeploy-check.mjs": {
+    "mtime": 1796805209.677,
+    "seen": 1796805438.04843,
+    "ast_hash": "7daf91f9805778f77eea49d7d32dae66",
+    "semantic_hash": "7daf91f9805778f77eea49d7d32dae66"
+  },
+  "firebase-app/scripts/subset-font.mjs": {
+    "mtime": 1796805209.69,
+    "seen": 1796805438.0484676,
+    "ast_hash": "d15ae73b75549c74bda224b52c26b82a",
+    "semantic_hash": "d15ae73b75549c74bda224b52c26b82a"
+  },
+  "firebase-app/scripts/toss-check.d.mts": {
+    "mtime": 1796805209.706,
+    "seen": 1796805438.0485141,
+    "ast_hash": "fb9b92f4fe9252af4886081f900b3f69",
+    "semantic_hash": "fb9b92f4fe9252af4886081f900b3f69"
+  },
+  "firebase-app/scripts/toss-check.mjs": {
+    "mtime": 1796805209.72,
+    "seen": 1796805438.048551,
+    "ast_hash": "1d4ce8c47736450a6ef55a0f2139f658",
+    "semantic_hash": "1d4ce8c47736450a6ef55a0f2139f658"
+  },
+  "firebase-app/src/App.tsx": {
+    "mtime": 1796805209.744,
+    "seen": 1796805438.048589,
+    "ast_hash": "7df945d7d6f7c47c99db699d0460a118",
+    "semantic_hash": "7df945d7d6f7c47c99db699d0460a118"
+  },
+  "firebase-app/src/admin/AdminApp.tsx": {
+    "mtime": 1796805209.776,
+    "seen": 1796805438.048627,
+    "ast_hash": "d1ecd64234ca46811ab48002f4bc4a06",
+    "semantic_hash": "d1ecd64234ca46811ab48002f4bc4a06"
+  },
+  "firebase-app/src/admin/adImage.ts": {
+    "mtime": 1796805209.793,
+    "seen": 1796805438.04867,
+    "ast_hash": "76c6b301c9f465094121930201d4b71a",
+    "semantic_hash": "76c6b301c9f465094121930201d4b71a"
+  },
+  "firebase-app/src/admin/data.ts": {
+    "mtime": 1796805209.808,
+    "seen": 1796805438.048711,
+    "ast_hash": "9af6a89e09ba9fb9128056f0b768debf",
+    "semantic_hash": "9af6a89e09ba9fb9128056f0b768debf"
+  },
+  "firebase-app/src/admin/kbo.ts": {
+    "mtime": 1796805209.826,
+    "seen": 1796805438.048752,
+    "ast_hash": "dfb576a12c55145ccaf3ce7c55480514",
+    "semantic_hash": "dfb576a12c55145ccaf3ce7c55480514"
+  },
+  "firebase-app/src/admin/members.ts": {
+    "mtime": 1796805209.841,
+    "seen": 1796805438.0487938,
+    "ast_hash": "bc54701b9697ab3164c5320d7d8471d6",
+    "semantic_hash": "bc54701b9697ab3164c5320d7d8471d6"
+  },
+  "firebase-app/src/admin/newsFeed.ts": {
+    "mtime": 1796805209.855,
+    "seen": 1796805438.0488343,
+    "ast_hash": "8435a92cebd17874358ae346e2bd3fcc",
+    "semantic_hash": "8435a92cebd17874358ae346e2bd3fcc"
+  },
+  "firebase-app/src/admin/pages/AdsPage.tsx": {
+    "mtime": 1796805209.882,
+    "seen": 1796805438.0488753,
+    "ast_hash": "c4819fdbf04da8545dacc618e867ed02",
+    "semantic_hash": "c4819fdbf04da8545dacc618e867ed02"
+  },
+  "firebase-app/src/admin/pages/DashboardPage.tsx": {
+    "mtime": 1796805209.897,
+    "seen": 1796805438.0489223,
+    "ast_hash": "54ef086c6912cbd81921711ae61589db",
+    "semantic_hash": "54ef086c6912cbd81921711ae61589db"
+  },
+  "firebase-app/src/admin/pages/EventsPage.tsx": {
+    "mtime": 1796805209.913,
+    "seen": 1796805438.048969,
+    "ast_hash": "0a66831e6e833c3996199c653de9e210",
+    "semantic_hash": "0a66831e6e833c3996199c653de9e210"
+  },
+  "firebase-app/src/admin/pages/GamesPage.tsx": {
+    "mtime": 1796805209.93,
+    "seen": 1796805438.0490146,
+    "ast_hash": "0228e64d2029ca233cb3863a93c99174",
+    "semantic_hash": "0228e64d2029ca233cb3863a93c99174"
+  },
+  "firebase-app/src/admin/pages/GuardiansPage.tsx": {
+    "mtime": 1796805209.958,
+    "seen": 1796805438.0490608,
+    "ast_hash": "4c73b6046098431032cfe7a1dbdd88cb",
+    "semantic_hash": "4c73b6046098431032cfe7a1dbdd88cb"
+  },
+  "firebase-app/src/admin/pages/KboQuizPage.tsx": {
+    "mtime": 1796805209.973,
+    "seen": 1796805438.0491066,
+    "ast_hash": "e9d890457f769be1033e4ad1cc6c14cf",
+    "semantic_hash": "e9d890457f769be1033e4ad1cc6c14cf"
+  },
+  "firebase-app/src/admin/pages/LogsPage.tsx": {
+    "mtime": 1796805209.987,
+    "seen": 1796805438.0491512,
+    "ast_hash": "f6fb7460b400a3da6b9731b91e397aad",
+    "semantic_hash": "f6fb7460b400a3da6b9731b91e397aad"
+  },
+  "firebase-app/src/admin/pages/MemberActions.tsx": {
+    "mtime": 1796805210.004,
+    "seen": 1796805438.049206,
+    "ast_hash": "9c1cfdd0e4c1beadd0f7558f0a9219e3",
+    "semantic_hash": "9c1cfdd0e4c1beadd0f7558f0a9219e3"
+  },
+  "firebase-app/src/admin/pages/MembersPage.tsx": {
+    "mtime": 1796805210.021,
+    "seen": 1796805438.0492623,
+    "ast_hash": "3745d9026dedc9da282a91cf35900543",
+    "semantic_hash": "3745d9026dedc9da282a91cf35900543"
+  },
+  "firebase-app/src/admin/pages/NewsFeedPage.tsx": {
+    "mtime": 1796805210.036,
+    "seen": 1796805438.0493128,
+    "ast_hash": "056ac8ddf7f3c8479cd1f47191dfcf18",
+    "semantic_hash": "056ac8ddf7f3c8479cd1f47191dfcf18"
+  },
+  "firebase-app/src/admin/pages/NewsPage.tsx": {
+    "mtime": 1796805210.051,
+    "seen": 1796805438.049358,
+    "ast_hash": "57ab37c0be29a78977906d483610c733",
+    "semantic_hash": "57ab37c0be29a78977906d483610c733"
+  },
+  "firebase-app/src/admin/pages/NoticesPage.tsx": {
+    "mtime": 1796805210.066,
+    "seen": 1796805438.049403,
+    "ast_hash": "110ccbd27dfdfb82839604ffe3d73542",
+    "semantic_hash": "110ccbd27dfdfb82839604ffe3d73542"
+  },
+  "firebase-app/src/admin/pages/RoomsPage.tsx": {
+    "mtime": 1796805210.08,
+    "seen": 1796805438.049448,
+    "ast_hash": "fabdd48df9271422cc1366b7d8d2973f",
+    "semantic_hash": "fabdd48df9271422cc1366b7d8d2973f"
+  },
+  "firebase-app/src/admin/pages/SignupsPage.tsx": {
+    "mtime": 1796805210.094,
+    "seen": 1796805438.0494921,
+    "ast_hash": "5e4a0f50f4a742885c73cc304a9151e0",
+    "semantic_hash": "5e4a0f50f4a742885c73cc304a9151e0"
+  },
+  "firebase-app/src/admin/pages/SquadsPage.tsx": {
+    "mtime": 1796805210.11,
+    "seen": 1796805438.0495372,
+    "ast_hash": "b2e9a5d63c960abec79d7e47fd1eb90a",
+    "semantic_hash": "b2e9a5d63c960abec79d7e47fd1eb90a"
+  },
+  "firebase-app/src/admin/session.tsx": {
+    "mtime": 1796805210.122,
+    "seen": 1796805438.049583,
+    "ast_hash": "dba790d03fe19438cee7f88b09f98005",
+    "semantic_hash": "dba790d03fe19438cee7f88b09f98005"
+  },
+  "firebase-app/src/admin/ui.tsx": {
+    "mtime": 1796805210.137,
+    "seen": 1796805438.0496237,
+    "ast_hash": "d4c4cbe5aa3f2ca0b549603ea40b5c15",
+    "semantic_hash": "d4c4cbe5aa3f2ca0b549603ea40b5c15"
+  },
+  "firebase-app/src/admin/useView.tsx": {
+    "mtime": 1796805210.151,
+    "seen": 1796805438.0496671,
+    "ast_hash": "3f77c4843152ab6b4490efd6423bd3b2",
+    "semantic_hash": "3f77c4843152ab6b4490efd6423bd3b2"
+  },
+  "firebase-app/src/admin/views.ts": {
+    "mtime": 1796805210.166,
+    "seen": 1796805438.0497086,
+    "ast_hash": "e61d5e5266763ba934c3a921220fde72",
+    "semantic_hash": "e61d5e5266763ba934c3a921220fde72"
+  },
+  "firebase-app/src/app/fonts.css": {
+    "mtime": 1796805210.19,
+    "seen": 1796805438.0497503,
+    "ast_hash": "dc63aaac32b4257bd4211fc667807c12",
+    "semantic_hash": "dc63aaac32b4257bd4211fc667807c12",
+    "ast_empty": true
+  },
+  "firebase-app/src/app/globals.css": {
+    "mtime": 1796805210.205,
+    "seen": 1796805438.049752,
+    "ast_hash": "668f2645810cb16968bd2e782fdacafa",
+    "semantic_hash": "668f2645810cb16968bd2e782fdacafa",
+    "ast_empty": true
+  },
+  "firebase-app/src/auth/AuthProvider.tsx": {
+    "mtime": 1796805210.335,
+    "seen": 1796805438.049754,
+    "ast_hash": "55d97a1ebcbf651afba9e7cfa57c1d9e",
+    "semantic_hash": "55d97a1ebcbf651afba9e7cfa57c1d9e"
+  },
+  "firebase-app/src/auth/useGuestFallback.ts": {
+    "mtime": 1796805210.35,
+    "seen": 1796805438.049806,
+    "ast_hash": "a561451441bbbdaca0fc0b5b6de4f4e3",
+    "semantic_hash": "a561451441bbbdaca0fc0b5b6de4f4e3"
+  },
+  "firebase-app/src/components/NoticeBanner.tsx": {
+    "mtime": 1796805210.373,
+    "seen": 1796805438.0498474,
+    "ast_hash": "419d7c4d3bb7fcd8841db19fdc19d0fc",
+    "semantic_hash": "419d7c4d3bb7fcd8841db19fdc19d0fc"
+  },
+  "firebase-app/src/components/ads/AdSlot.tsx": {
+    "mtime": 1796805210.398,
+    "seen": 1796805438.0499005,
+    "ast_hash": "822fd20c8db608b3f5759bba5ce73641",
+    "semantic_hash": "822fd20c8db608b3f5759bba5ce73641"
+  },
+  "firebase-app/src/components/display/DisplaySettings.tsx": {
+    "mtime": 1796805210.422,
+    "seen": 1796805438.0499475,
+    "ast_hash": "24d83729c89f661a3e46c0e5f01f52bf",
+    "semantic_hash": "24d83729c89f661a3e46c0e5f01f52bf"
+  },
+  "firebase-app/src/components/effects/Effects.tsx": {
+    "mtime": 1796805210.447,
+    "seen": 1796805438.0499952,
+    "ast_hash": "6182f092293aa0b0afa0970c9a3f714c",
+    "semantic_hash": "6182f092293aa0b0afa0970c9a3f714c"
+  },
+  "firebase-app/src/components/engagement/AttendanceCalendar.tsx": {
+    "mtime": 1796805210.472,
+    "seen": 1796805438.0500426,
+    "ast_hash": "c2ce28906223e20ad34b577303b12631",
+    "semantic_hash": "c2ce28906223e20ad34b577303b12631"
+  },
+  "firebase-app/src/components/engagement/AttendanceCard.tsx": {
+    "mtime": 1796805210.488,
+    "seen": 1796805438.0500894,
+    "ast_hash": "e466983d51b6e0f3b07906c813d6928f",
+    "semantic_hash": "e466983d51b6e0f3b07906c813d6928f"
+  },
+  "firebase-app/src/components/game/BaseDiamond.tsx": {
+    "mtime": 1796805210.512,
+    "seen": 1796805438.0501351,
+    "ast_hash": "7bbb3e85dbab4f9df2a095e47524785a",
+    "semantic_hash": "7bbb3e85dbab4f9df2a095e47524785a"
+  },
+  "firebase-app/src/components/game/BoxScore.tsx": {
+    "mtime": 1796805210.525,
+    "seen": 1796805438.050182,
+    "ast_hash": "5edb8a5b9a2498c9665a229b7f53c6f8",
+    "semantic_hash": "5edb8a5b9a2498c9665a229b7f53c6f8"
+  },
+  "firebase-app/src/components/game/ChanceEvent.tsx": {
+    "mtime": 1796805210.542,
+    "seen": 1796805438.050227,
+    "ast_hash": "0cf97ae2ae191b454fc759ed35fbea42",
+    "semantic_hash": "0cf97ae2ae191b454fc759ed35fbea42"
+  },
+  "firebase-app/src/components/game/QuestionView.tsx": {
+    "mtime": 1796805210.573,
+    "seen": 1796805438.050272,
+    "ast_hash": "dc7acb6a7c04d15c4b2ab1ff4ba9a368",
+    "semantic_hash": "dc7acb6a7c04d15c4b2ab1ff4ba9a368"
+  },
+  "firebase-app/src/components/game/QuestionWithHints.tsx": {
+    "mtime": 1796805210.588,
+    "seen": 1796805438.0503297,
+    "ast_hash": "78e8af77eff8ed603a0059199b1a5780",
+    "semantic_hash": "78e8af77eff8ed603a0059199b1a5780"
+  },
+  "firebase-app/src/components/game/ScoreBoard.tsx": {
+    "mtime": 1796805210.602,
+    "seen": 1796805438.050375,
+    "ast_hash": "bc71802798b3aa795b302e097303e20a",
+    "semantic_hash": "bc71802798b3aa795b302e097303e20a"
+  },
+  "firebase-app/src/components/game/SignupNudge.tsx": {
+    "mtime": 1796805210.615,
+    "seen": 1796805438.0504203,
+    "ast_hash": "8cd1376bc7ffae7f0c016054f6d25600",
+    "semantic_hash": "8cd1376bc7ffae7f0c016054f6d25600"
+  },
+  "firebase-app/src/components/home/DailyLink.tsx": {
+    "mtime": 1796805210.638,
+    "seen": 1796805438.0504744,
+    "ast_hash": "23b2a9607fbac1d70358728ceade04d0",
+    "semantic_hash": "23b2a9607fbac1d70358728ceade04d0"
+  },
+  "firebase-app/src/components/home/HeroSky.tsx": {
+    "mtime": 1796805210.653,
+    "seen": 1796805438.050529,
+    "ast_hash": "7e7218a7208888408d9e04c564c71a4c",
+    "semantic_hash": "7e7218a7208888408d9e04c564c71a4c"
+  },
+  "firebase-app/src/components/home/HowToPlay.tsx": {
+    "mtime": 1796805210.668,
+    "seen": 1796805438.05058,
+    "ast_hash": "111dec186ac0f1d10c1c022f9fd3748b",
+    "semantic_hash": "111dec186ac0f1d10c1c022f9fd3748b"
+  },
+  "firebase-app/src/components/home/KboQuizCard.tsx": {
+    "mtime": 1796805210.682,
+    "seen": 1796805438.0506253,
+    "ast_hash": "3e37f1e3f6f1d6ad1781c1845264c12a",
+    "semantic_hash": "3e37f1e3f6f1d6ad1781c1845264c12a"
+  },
+  "firebase-app/src/components/home/MemberPerks.tsx": {
+    "mtime": 1796805210.696,
+    "seen": 1796805438.0506701,
+    "ast_hash": "e006fcf49bcb9b107f96239d52e72fb5",
+    "semantic_hash": "e006fcf49bcb9b107f96239d52e72fb5"
+  },
+  "firebase-app/src/components/home/NewsPreview.tsx": {
+    "mtime": 1796805210.709,
+    "seen": 1796805438.0507147,
+    "ast_hash": "0802f90d47d9f52dce88073454b72543",
+    "semantic_hash": "0802f90d47d9f52dce88073454b72543"
+  },
+  "firebase-app/src/components/home/ReminderCard.tsx": {
+    "mtime": 1796805210.725,
+    "seen": 1796805438.0507607,
+    "ast_hash": "1ffdeb325117b95067f99f6b6651d487",
+    "semantic_hash": "1ffdeb325117b95067f99f6b6651d487"
+  },
+  "firebase-app/src/components/home/ReviewDue.tsx": {
+    "mtime": 1796805210.751,
+    "seen": 1796805438.0508058,
+    "ast_hash": "417ab65f8e8dcce7600a1d1f7095f307",
+    "semantic_hash": "417ab65f8e8dcce7600a1d1f7095f307"
+  },
+  "firebase-app/src/components/home/StartButton.tsx": {
+    "mtime": 1796805210.765,
+    "seen": 1796805438.0508504,
+    "ast_hash": "443a90cd15dfa4df221a9d47b280a38e",
+    "semantic_hash": "443a90cd15dfa4df221a9d47b280a38e"
+  },
+  "firebase-app/src/components/layout/SiteHeader.tsx": {
+    "mtime": 1796805210.788,
+    "seen": 1796805438.0508955,
+    "ast_hash": "f5a0a857dabce7de758087b8b2be219a",
+    "semantic_hash": "f5a0a857dabce7de758087b8b2be219a"
+  },
+  "firebase-app/src/components/profile/PlayerInputs.tsx": {
+    "mtime": 1796805210.831,
+    "seen": 1796805438.0509424,
+    "ast_hash": "5dfc7a17d0aaf5372f06ded9e15077d3",
+    "semantic_hash": "5dfc7a17d0aaf5372f06ded9e15077d3"
+  },
+  "firebase-app/src/components/profile/TeamRankPicker.tsx": {
+    "mtime": 1796805210.845,
+    "seen": 1796805438.0509884,
+    "ast_hash": "ad7966a83dd379de5dbf01a375d40712",
+    "semantic_hash": "ad7966a83dd379de5dbf01a375d40712"
+  },
+  "firebase-app/src/components/pwa/BookmarkButton.tsx": {
+    "mtime": 1796805210.867,
+    "seen": 1796805438.0510342,
+    "ast_hash": "6db7c3f24e2fa3ec11590cc7518ec666",
+    "semantic_hash": "6db7c3f24e2fa3ec11590cc7518ec666"
+  },
+  "firebase-app/src/components/pwa/InstallGuide.tsx": {
+    "mtime": 1796805210.882,
+    "seen": 1796805438.0510805,
+    "ast_hash": "edf2c65ed6ea46e15cc90381ce873463",
+    "semantic_hash": "edf2c65ed6ea46e15cc90381ce873463"
+  },
+  "firebase-app/src/components/pwa/InstallOffer.tsx": {
+    "mtime": 1796805210.896,
+    "seen": 1796805438.0511355,
+    "ast_hash": "ab9e8505dcbfb2320b6766f7455ac879",
+    "semantic_hash": "ab9e8505dcbfb2320b6766f7455ac879"
+  },
+  "firebase-app/src/components/share/ResultCardButton.tsx": {
+    "mtime": 1796805210.929,
+    "seen": 1796805438.0511868,
+    "ast_hash": "53bd726a207f235976315f3b1be8ba84",
+    "semantic_hash": "53bd726a207f235976315f3b1be8ba84"
+  },
+  "firebase-app/src/components/squad/LogoEditor.tsx": {
+    "mtime": 1796805210.963,
+    "seen": 1796805438.051233,
+    "ast_hash": "9b0a7f31b5879ebda1326745c6566f57",
+    "semantic_hash": "9b0a7f31b5879ebda1326745c6566f57"
+  },
+  "firebase-app/src/components/squad/SquadLogo.tsx": {
+    "mtime": 1796805210.975,
+    "seen": 1796805438.0512776,
+    "ast_hash": "cbe26ad70ef02550405e8e393b5c9e5d",
+    "semantic_hash": "cbe26ad70ef02550405e8e393b5c9e5d"
+  },
+  "firebase-app/src/content/chosung.ts": {
+    "mtime": 1796805211.003,
+    "seen": 1796805438.0513227,
+    "ast_hash": "fedfbd64351c7a37ef698a3932b81467",
+    "semantic_hash": "fedfbd64351c7a37ef698a3932b81467"
+  },
+  "firebase-app/src/content/privacy.ts": {
+    "mtime": 1796805211.017,
+    "seen": 1796805438.0513642,
+    "ast_hash": "ac46122ae886c5172ad7828ccee4c7c3",
+    "semantic_hash": "ac46122ae886c5172ad7828ccee4c7c3"
+  },
+  "firebase-app/src/content/questions.generated.json": {
+    "mtime": 1796805211.078,
+    "seen": 1796805438.051406,
+    "ast_hash": "66af8f7485d7de715bc177bba1f18016",
+    "semantic_hash": "66af8f7485d7de715bc177bba1f18016",
+    "ast_empty": true
+  },
+  "firebase-app/src/content/questions.ts": {
+    "mtime": 1796805211.093,
+    "seen": 1796805438.0514073,
+    "ast_hash": "dde04a070b37ca0afb5bf37e8a7a0360",
+    "semantic_hash": "dde04a070b37ca0afb5bf37e8a7a0360"
+  },
+  "firebase-app/src/content/teams.ts": {
+    "mtime": 1796805211.111,
+    "seen": 1796805438.0514486,
+    "ast_hash": "dbf4de505cc8f476d8a6b7cbad37885f",
+    "semantic_hash": "dbf4de505cc8f476d8a6b7cbad37885f"
+  },
+  "firebase-app/src/lib/achievements/rules.ts": {
+    "mtime": 1796805211.158,
+    "seen": 1796805438.0514896,
+    "ast_hash": "4bfa4a850e905aca4f92a6f291588279",
+    "semantic_hash": "4bfa4a850e905aca4f92a6f291588279"
+  },
+  "firebase-app/src/lib/admin/access.ts": {
+    "mtime": 1796805211.186,
+    "seen": 1796805438.0515394,
+    "ast_hash": "9ab7ae82d62e7186421cbd1f42e8b3b5",
+    "semantic_hash": "9ab7ae82d62e7186421cbd1f42e8b3b5"
+  },
+  "firebase-app/src/lib/admin/notices.ts": {
+    "mtime": 1796805211.2,
+    "seen": 1796805438.0515857,
+    "ast_hash": "1cd752cfaa1fa0a39beb6b0c1c1f9f8f",
+    "semantic_hash": "1cd752cfaa1fa0a39beb6b0c1c1f9f8f"
+  },
+  "firebase-app/src/lib/admin/views.ts": {
+    "mtime": 1796805211.215,
+    "seen": 1796805438.0516305,
+    "ast_hash": "98d72d3d1e9ad6865abc89923950a3d4",
+    "semantic_hash": "98d72d3d1e9ad6865abc89923950a3d4"
+  },
+  "firebase-app/src/lib/ads/ads.ts": {
+    "mtime": 1796805211.238,
+    "seen": 1796805438.051675,
+    "ast_hash": "7fe82e94bdd550253c0b9dab07cda770",
+    "semantic_hash": "7fe82e94bdd550253c0b9dab07cda770"
+  },
+  "firebase-app/src/lib/auth/actions.ts": {
+    "mtime": 1796805211.264,
+    "seen": 1796805438.0517223,
+    "ast_hash": "9ddf6bab97d08e89ce3e04dbe38a9463",
+    "semantic_hash": "9ddf6bab97d08e89ce3e04dbe38a9463"
+  },
+  "firebase-app/src/lib/auth/gate.ts": {
+    "mtime": 1796805211.278,
+    "seen": 1796805438.0517685,
+    "ast_hash": "0a334cb7d177a74e3403a78eb976c44a",
+    "semantic_hash": "0a334cb7d177a74e3403a78eb976c44a"
+  },
+  "firebase-app/src/lib/auth/guardian.ts": {
+    "mtime": 1796805211.296,
+    "seen": 1796805438.0518134,
+    "ast_hash": "8238d44ad13317e1b656e23ea2528694",
+    "semantic_hash": "8238d44ad13317e1b656e23ea2528694"
+  },
+  "firebase-app/src/lib/auth/messages.ts": {
+    "mtime": 1796805211.311,
+    "seen": 1796805438.0518584,
+    "ast_hash": "082c72559b5fa6e34a4fd0ca0671db51",
+    "semantic_hash": "082c72559b5fa6e34a4fd0ca0671db51"
+  },
+  "firebase-app/src/lib/auth/profile.ts": {
+    "mtime": 1796805211.329,
+    "seen": 1796805438.0519028,
+    "ast_hash": "177b7cf8ef2f15df808ce737fdf79e49",
+    "semantic_hash": "177b7cf8ef2f15df808ce737fdf79e49"
+  },
+  "firebase-app/src/lib/auth/returnTo.ts": {
+    "mtime": 1796805211.345,
+    "seen": 1796805438.0519478,
+    "ast_hash": "27d7ff80e536f46e32746ecbf5f08051",
+    "semantic_hash": "27d7ff80e536f46e32746ecbf5f08051"
+  },
+  "firebase-app/src/lib/data/keys.ts": {
+    "mtime": 1796805211.368,
+    "seen": 1796805438.0519934,
+    "ast_hash": "742d5a278e72326da6b77b27734c57b9",
+    "semantic_hash": "742d5a278e72326da6b77b27734c57b9"
+  },
+  "firebase-app/src/lib/data/types.ts": {
+    "mtime": 1796805211.381,
+    "seen": 1796805438.0520396,
+    "ast_hash": "e9cb3a707668fb7f66e251b1ca4672a3",
+    "semantic_hash": "e9cb3a707668fb7f66e251b1ca4672a3"
+  },
+  "firebase-app/src/lib/design/contrast.ts": {
+    "mtime": 1796805211.405,
+    "seen": 1796805438.052085,
+    "ast_hash": "7284ce606d30fbddd26d24ce4b7f9425",
+    "semantic_hash": "7284ce606d30fbddd26d24ce4b7f9425"
+  },
+  "firebase-app/src/lib/display/preference.ts": {
+    "mtime": 1796805211.436,
+    "seen": 1796805438.0521326,
+    "ast_hash": "f79bd9db310a325bef606296a80a7985",
+    "semantic_hash": "f79bd9db310a325bef606296a80a7985"
+  },
+  "firebase-app/src/lib/effects/catalog.ts": {
+    "mtime": 1796805211.459,
+    "seen": 1796805438.0521789,
+    "ast_hash": "0e587661f5549de3265243d076f7bf9a",
+    "semantic_hash": "0e587661f5549de3265243d076f7bf9a"
+  },
+  "firebase-app/src/lib/effects/celebrate.ts": {
+    "mtime": 1796805211.475,
+    "seen": 1796805438.0522256,
+    "ast_hash": "5f9e843c1fea17ccbffd28a74f27abdd",
+    "semantic_hash": "5f9e843c1fea17ccbffd28a74f27abdd"
+  },
+  "firebase-app/src/lib/effects/engine.ts": {
+    "mtime": 1796805211.492,
+    "seen": 1796805438.0522711,
+    "ast_hash": "4d827044044f96c693ff05a01e23a1e0",
+    "semantic_hash": "4d827044044f96c693ff05a01e23a1e0"
+  },
+  "firebase-app/src/lib/effects/preference.ts": {
+    "mtime": 1796805211.504,
+    "seen": 1796805438.052316,
+    "ast_hash": "95614c2bb1b9869718cd6edf90d78a57",
+    "semantic_hash": "95614c2bb1b9869718cd6edf90d78a57"
+  },
+  "firebase-app/src/lib/engine/atBat.ts": {
+    "mtime": 1796805211.532,
+    "seen": 1796805438.0523608,
+    "ast_hash": "218d574b43687401046297aeaddd947e",
+    "semantic_hash": "218d574b43687401046297aeaddd947e"
+  },
+  "firebase-app/src/lib/engine/boxScore.ts": {
+    "mtime": 1796805211.546,
+    "seen": 1796805438.0524077,
+    "ast_hash": "07c90b4c4376875f83d958750a87c750",
+    "semantic_hash": "07c90b4c4376875f83d958750a87c750"
+  },
+  "firebase-app/src/lib/engine/index.ts": {
+    "mtime": 1796805211.562,
+    "seen": 1796805438.052453,
+    "ast_hash": "db72e4a7a36eb0f4c50821c409bd26a1",
+    "semantic_hash": "db72e4a7a36eb0f4c50821c409bd26a1"
+  },
+  "firebase-app/src/lib/engine/runners.ts": {
+    "mtime": 1796805211.575,
+    "seen": 1796805438.052498,
+    "ast_hash": "c19bd4b037200fe37a32fdac71f76742",
+    "semantic_hash": "c19bd4b037200fe37a32fdac71f76742"
+  },
+  "firebase-app/src/lib/engine/session.ts": {
+    "mtime": 1796805211.589,
+    "seen": 1796805438.0525436,
+    "ast_hash": "0b8e953de9c3b6a1f8b086e5b047cd0a",
+    "semantic_hash": "0b8e953de9c3b6a1f8b086e5b047cd0a"
+  },
+  "firebase-app/src/lib/engine/types.ts": {
+    "mtime": 1796805211.621,
+    "seen": 1796805438.0525887,
+    "ast_hash": "0323e09566469a26ba9e6204554f78fa",
+    "semantic_hash": "0323e09566469a26ba9e6204554f78fa"
+  },
+  "firebase-app/src/lib/env.ts": {
+    "mtime": 1796805211.638,
+    "seen": 1796805438.0526352,
+    "ast_hash": "4fe39b61c32d19cf71f771236e3629d7",
+    "semantic_hash": "4fe39b61c32d19cf71f771236e3629d7"
+  },
+  "firebase-app/src/lib/firebase/app.ts": {
+    "mtime": 1796805211.67,
+    "seen": 1796805438.0526772,
+    "ast_hash": "533cfb553c300de66843eba55c92dbbc",
+    "semantic_hash": "533cfb553c300de66843eba55c92dbbc"
+  },
+  "firebase-app/src/lib/firebase/auth.ts": {
+    "mtime": 1796805211.683,
+    "seen": 1796805438.052725,
+    "ast_hash": "ade30af15036edca0a98e6b9413156be",
+    "semantic_hash": "ade30af15036edca0a98e6b9413156be"
+  },
+  "firebase-app/src/lib/firebase/db.ts": {
+    "mtime": 1796805211.697,
+    "seen": 1796805438.0527706,
+    "ast_hash": "5d6abce29d64a67c829d5b3c38a61422",
+    "semantic_hash": "5d6abce29d64a67c829d5b3c38a61422"
+  },
+  "firebase-app/src/lib/firebase/errors.ts": {
+    "mtime": 1796805211.711,
+    "seen": 1796805438.0528157,
+    "ast_hash": "e1d7b196233fb2fb184c9ef14d9ca4bc",
+    "semantic_hash": "e1d7b196233fb2fb184c9ef14d9ca4bc"
+  },
+  "firebase-app/src/lib/firebase/meter.ts": {
+    "mtime": 1796805211.726,
+    "seen": 1796805438.052864,
+    "ast_hash": "60ebe77091e2baed3165d396b22f65d8",
+    "semantic_hash": "60ebe77091e2baed3165d396b22f65d8"
+  },
+  "firebase-app/src/lib/firebase/sameOrigin.ts": {
+    "mtime": 1796805211.743,
+    "seen": 1796805438.0529082,
+    "ast_hash": "c6a5367b1dda5505deb6ee7965e30b31",
+    "semantic_hash": "c6a5367b1dda5505deb6ee7965e30b31"
+  },
+  "firebase-app/src/lib/game/attendance.ts": {
+    "mtime": 1796805211.769,
+    "seen": 1796805438.052954,
+    "ast_hash": "97e1038d9787d53e1ddeb10f6c64fcfe",
+    "semantic_hash": "97e1038d9787d53e1ddeb10f6c64fcfe"
+  },
+  "firebase-app/src/lib/game/chance.ts": {
+    "mtime": 1796805211.787,
+    "seen": 1796805438.0529995,
+    "ast_hash": "491d6e0b25355f3f0453204fa148bd83",
+    "semantic_hash": "491d6e0b25355f3f0453204fa148bd83"
+  },
+  "firebase-app/src/lib/game/daily.ts": {
+    "mtime": 1796805211.803,
+    "seen": 1796805438.0530443,
+    "ast_hash": "da272c861909bec88e23555b6d564e30",
+    "semantic_hash": "da272c861909bec88e23555b6d564e30"
+  },
+  "firebase-app/src/lib/game/engagement.ts": {
+    "mtime": 1796805211.819,
+    "seen": 1796805438.0530887,
+    "ast_hash": "1e2f6838f396f872b174ec7b8da4648d",
+    "semantic_hash": "1e2f6838f396f872b174ec7b8da4648d"
+  },
+  "firebase-app/src/lib/game/guestLimit.ts": {
+    "mtime": 1796805211.833,
+    "seen": 1796805438.0531335,
+    "ast_hash": "af7c5b769822e0bd3a0aeeee3063b27b",
+    "semantic_hash": "af7c5b769822e0bd3a0aeeee3063b27b"
+  },
+  "firebase-app/src/lib/game/hints.ts": {
+    "mtime": 1796805211.847,
+    "seen": 1796805438.053178,
+    "ast_hash": "9a9f63c6ede5c2d3afd3b584c656b45b",
+    "semantic_hash": "9a9f63c6ede5c2d3afd3b584c656b45b"
+  },
+  "firebase-app/src/lib/game/labels.ts": {
+    "mtime": 1796805211.86,
+    "seen": 1796805438.0532227,
+    "ast_hash": "91fb7cc3bcbef42c3bbde7de0ad539f3",
+    "semantic_hash": "91fb7cc3bcbef42c3bbde7de0ad539f3"
+  },
+  "firebase-app/src/lib/game/levelTest.ts": {
+    "mtime": 1796805211.876,
+    "seen": 1796805438.0532677,
+    "ast_hash": "c3dd33af8e609b2c6483c9161d16f155",
+    "semantic_hash": "c3dd33af8e609b2c6483c9161d16f155"
+  },
+  "firebase-app/src/lib/game/match.ts": {
+    "mtime": 1796805211.89,
+    "seen": 1796805438.0533125,
+    "ast_hash": "498402ae76a126cacfb344efdaff9b36",
+    "semantic_hash": "498402ae76a126cacfb344efdaff9b36"
+  },
+  "firebase-app/src/lib/game/moments.ts": {
+    "mtime": 1796805211.903,
+    "seen": 1796805438.0533571,
+    "ast_hash": "7e08e64c30413bc8c677e8753dc1dd12",
+    "semantic_hash": "7e08e64c30413bc8c677e8753dc1dd12"
+  },
+  "firebase-app/src/lib/game/nickname.ts": {
+    "mtime": 1796805211.921,
+    "seen": 1796805438.0534012,
+    "ast_hash": "ffe296bb1edd95648c1a0b737eb1791d",
+    "semantic_hash": "ffe296bb1edd95648c1a0b737eb1791d"
+  },
+  "firebase-app/src/lib/game/official.ts": {
+    "mtime": 1796805211.936,
+    "seen": 1796805438.0534477,
+    "ast_hash": "6d9da40f7852d4e0d01687a1e58b91a1",
+    "semantic_hash": "6d9da40f7852d4e0d01687a1e58b91a1"
+  },
+  "firebase-app/src/lib/game/officialRound.ts": {
+    "mtime": 1796805211.952,
+    "seen": 1796805438.0534923,
+    "ast_hash": "896a506c49093310219ab1b4394fe943",
+    "semantic_hash": "896a506c49093310219ab1b4394fe943"
+  },
+  "firebase-app/src/lib/game/persist.ts": {
+    "mtime": 1796805211.965,
+    "seen": 1796805438.0535378,
+    "ast_hash": "4622a0f091ccc3242b69846d93b14502",
+    "semantic_hash": "4622a0f091ccc3242b69846d93b14502"
+  },
+  "firebase-app/src/lib/game/review.ts": {
+    "mtime": 1796805211.981,
+    "seen": 1796805438.0535822,
+    "ast_hash": "3e36fb230964489d0fa82cf698eb408a",
+    "semantic_hash": "3e36fb230964489d0fa82cf698eb408a"
+  },
+  "firebase-app/src/lib/game/wallet.ts": {
+    "mtime": 1796805211.995,
+    "seen": 1796805438.0536268,
+    "ast_hash": "0d844271daaa3c4f1a1de349f217c15d",
+    "semantic_hash": "0d844271daaa3c4f1a1de349f217c15d"
+  },
+  "firebase-app/src/lib/game/welcome.ts": {
+    "mtime": 1796805212.008,
+    "seen": 1796805438.0536714,
+    "ast_hash": "b90a670f73ab9bbdfe3e67aa395a5818",
+    "semantic_hash": "b90a670f73ab9bbdfe3e67aa395a5818"
+  },
+  "firebase-app/src/lib/growth/acquisition.ts": {
+    "mtime": 1796805212.031,
+    "seen": 1796805438.053717,
+    "ast_hash": "fc6af8591a19a388f7207cd6456ec6d9",
+    "semantic_hash": "fc6af8591a19a388f7207cd6456ec6d9"
+  },
+  "firebase-app/src/lib/growth/invite.ts": {
+    "mtime": 1796805212.045,
+    "seen": 1796805438.0537632,
+    "ast_hash": "4d2bf21014b582c1a2c10650f396da5e",
+    "semantic_hash": "4d2bf21014b582c1a2c10650f396da5e"
+  },
+  "firebase-app/src/lib/growth/inviteApi.ts": {
+    "mtime": 1796805212.06,
+    "seen": 1796805438.053809,
+    "ast_hash": "16826be7d76d652bf863b32828dff17e",
+    "semantic_hash": "16826be7d76d652bf863b32828dff17e"
+  },
+  "firebase-app/src/lib/growth/record.ts": {
+    "mtime": 1796805212.076,
+    "seen": 1796805438.0538538,
+    "ast_hash": "f03397e38e03a70ad7591aca7ad52a11",
+    "semantic_hash": "f03397e38e03a70ad7591aca7ad52a11"
+  },
+  "firebase-app/src/lib/home/heroSky.ts": {
+    "mtime": 1796805212.106,
+    "seen": 1796805438.0538983,
+    "ast_hash": "949a249107b295c97400d9fdf8ef244e",
+    "semantic_hash": "949a249107b295c97400d9fdf8ef244e"
+  },
+  "firebase-app/src/lib/kbo/quiz.ts": {
+    "mtime": 1796805212.129,
+    "seen": 1796805438.0539434,
+    "ast_hash": "f93ed184e34699f759166894cda95227",
+    "semantic_hash": "f93ed184e34699f759166894cda95227"
+  },
+  "firebase-app/src/lib/kbo/set.ts": {
+    "mtime": 1796805212.141,
+    "seen": 1796805438.0539892,
+    "ast_hash": "b7e1675b5a11c91972bc7861ac83be23",
+    "semantic_hash": "b7e1675b5a11c91972bc7861ac83be23"
+  },
+  "firebase-app/src/lib/news/feeds.ts": {
+    "mtime": 1796805212.165,
+    "seen": 1796805438.054034,
+    "ast_hash": "618120d5420bc5f41fd76afe626556a9",
+    "semantic_hash": "618120d5420bc5f41fd76afe626556a9"
+  },
+  "firebase-app/src/lib/news/quizDraft.ts": {
+    "mtime": 1796805212.181,
+    "seen": 1796805438.054079,
+    "ast_hash": "51ad75c499aa42464c64e4f1dcfb2a2e",
+    "semantic_hash": "51ad75c499aa42464c64e4f1dcfb2a2e"
+  },
+  "firebase-app/src/lib/news/validate.ts": {
+    "mtime": 1796805212.195,
+    "seen": 1796805438.0541523,
+    "ast_hash": "803a549e8aca6611cc059b205c5202e0",
+    "semantic_hash": "803a549e8aca6611cc059b205c5202e0"
+  },
+  "firebase-app/src/lib/platform/features.ts": {
+    "mtime": 1796805212.219,
+    "seen": 1796805438.0541985,
+    "ast_hash": "b466350091ff802bed90e234a12369cd",
+    "semantic_hash": "b466350091ff802bed90e234a12369cd"
+  },
+  "firebase-app/src/lib/platform/share.ts": {
+    "mtime": 1796805212.232,
+    "seen": 1796805438.0542445,
+    "ast_hash": "c5ea73010fc213911cf346c4200fca27",
+    "semantic_hash": "c5ea73010fc213911cf346c4200fca27"
+  },
+  "firebase-app/src/lib/privacy/retention.ts": {
+    "mtime": 1796805212.257,
+    "seen": 1796805438.054291,
+    "ast_hash": "aeab8c35873d078b374e2149a0e90804",
+    "semantic_hash": "aeab8c35873d078b374e2149a0e90804"
+  },
+  "firebase-app/src/lib/profile/save.ts": {
+    "mtime": 1796805212.282,
+    "seen": 1796805438.0543516,
+    "ast_hash": "8638979f40a38a02f1e9b89925c181f7",
+    "semantic_hash": "8638979f40a38a02f1e9b89925c181f7"
+  },
+  "firebase-app/src/lib/profile/validate.ts": {
+    "mtime": 1796805212.298,
+    "seen": 1796805438.054397,
+    "ast_hash": "6e15522fb3f40d6db60755192786e343",
+    "semantic_hash": "6e15522fb3f40d6db60755192786e343"
+  },
+  "firebase-app/src/lib/public/adImage.ts": {
+    "mtime": 1796805212.323,
+    "seen": 1796805438.0544417,
+    "ast_hash": "93a8f401ba550f7f09a5b1826934087b",
+    "semantic_hash": "93a8f401ba550f7f09a5b1826934087b"
+  },
+  "firebase-app/src/lib/public/home.ts": {
+    "mtime": 1796805212.336,
+    "seen": 1796805438.0544872,
+    "ast_hash": "2509598f66d33dff55ac6158f2ac0f63",
+    "semantic_hash": "2509598f66d33dff55ac6158f2ac0f63"
+  },
+  "firebase-app/src/lib/public/news.ts": {
+    "mtime": 1796805212.349,
+    "seen": 1796805438.0545335,
+    "ast_hash": "357a7fb5183bfcb7bd5b57629d6bb571",
+    "semantic_hash": "357a7fb5183bfcb7bd5b57629d6bb571"
+  },
+  "firebase-app/src/lib/pwa/install.ts": {
+    "mtime": 1796805212.373,
+    "seen": 1796805438.0545774,
+    "ast_hash": "6a0a3f01230597ed45b5738b667357fd",
+    "semantic_hash": "6a0a3f01230597ed45b5738b667357fd"
+  },
+  "firebase-app/src/lib/reminder/calendar.ts": {
+    "mtime": 1796805212.4,
+    "seen": 1796805438.0546227,
+    "ast_hash": "f1243735e1044dd81b535ac881d5d0e9",
+    "semantic_hash": "f1243735e1044dd81b535ac881d5d0e9"
+  },
+  "firebase-app/src/lib/room/api.ts": {
+    "mtime": 1796805212.425,
+    "seen": 1796805438.05467,
+    "ast_hash": "adb574f424338a9857cf6e7d8d7d241b",
+    "semantic_hash": "adb574f424338a9857cf6e7d8d7d241b"
+  },
+  "firebase-app/src/lib/room/battle.ts": {
+    "mtime": 1796805212.44,
+    "seen": 1796805438.0547178,
+    "ast_hash": "7f894361f5f8797c01e9800436d26b45",
+    "semantic_hash": "7f894361f5f8797c01e9800436d26b45"
+  },
+  "firebase-app/src/lib/room/nickname.ts": {
+    "mtime": 1796805212.455,
+    "seen": 1796805438.0547633,
+    "ast_hash": "f8c16200c5046fc42ed0f12e3b0e917c",
+    "semantic_hash": "f8c16200c5046fc42ed0f12e3b0e917c"
+  },
+  "firebase-app/src/lib/room/view.ts": {
+    "mtime": 1796805212.469,
+    "seen": 1796805438.0548081,
+    "ast_hash": "d2ca78c4370a0927620d2752f7b06b14",
+    "semantic_hash": "d2ca78c4370a0927620d2752f7b06b14"
+  },
+  "firebase-app/src/lib/share/resultCard.ts": {
+    "mtime": 1796805212.494,
+    "seen": 1796805438.0548544,
+    "ast_hash": "8f86f87964a2b870f05e7268009d6377",
+    "semantic_hash": "8f86f87964a2b870f05e7268009d6377"
+  },
+  "firebase-app/src/lib/sound/sound.ts": {
+    "mtime": 1796805212.518,
+    "seen": 1796805438.0549023,
+    "ast_hash": "98a09209fa099f52bd230b268c458b40",
+    "semantic_hash": "98a09209fa099f52bd230b268c458b40"
+  },
+  "firebase-app/src/lib/squad/squad.ts": {
+    "mtime": 1796805212.542,
+    "seen": 1796805438.054948,
+    "ast_hash": "0a73b2aaf289ffc69f1b3d099c63ebf4",
+    "semantic_hash": "0a73b2aaf289ffc69f1b3d099c63ebf4"
+  },
+  "firebase-app/src/lib/squad/squadApi.ts": {
+    "mtime": 1796805212.558,
+    "seen": 1796805438.0549932,
+    "ast_hash": "d5229be9202ee1ff3e35fbdd31cb58fc",
+    "semantic_hash": "d5229be9202ee1ff3e35fbdd31cb58fc"
+  },
+  "firebase-app/src/lib/theme/base.ts": {
+    "mtime": 1796805212.583,
+    "seen": 1796805438.0550385,
+    "ast_hash": "752390ea1ae773875b33b45dd41b2d50",
+    "semantic_hash": "752390ea1ae773875b33b45dd41b2d50"
+  },
+  "firebase-app/src/lib/theme/color.ts": {
+    "mtime": 1796805212.597,
+    "seen": 1796805438.0550842,
+    "ast_hash": "398ba76fec6aa3bc8cbf56aca6b65918",
+    "semantic_hash": "398ba76fec6aa3bc8cbf56aca6b65918"
+  },
+  "firebase-app/src/lib/theme/derive.ts": {
+    "mtime": 1796805212.612,
+    "seen": 1796805438.0551283,
+    "ast_hash": "1f2e16088eab88248deb2bd5b46b0410",
+    "semantic_hash": "1f2e16088eab88248deb2bd5b46b0410"
+  },
+  "firebase-app/src/lib/theme/documentTeam.ts": {
+    "mtime": 1796805212.625,
+    "seen": 1796805438.0551724,
+    "ast_hash": "0d0986dbabd26620a1c733bf555c49ab",
+    "semantic_hash": "0d0986dbabd26620a1c733bf555c49ab"
+  },
+  "firebase-app/src/lib/theme/material.ts": {
+    "mtime": 1796805212.641,
+    "seen": 1796805438.0552166,
+    "ast_hash": "ab9c3065c405b30f0c28b263d05c8287",
+    "semantic_hash": "ab9c3065c405b30f0c28b263d05c8287"
+  },
+  "firebase-app/src/lib/theme/style.ts": {
+    "mtime": 1796805212.656,
+    "seen": 1796805438.0552614,
+    "ast_hash": "c1d74bf48512052f9e9d143c02315914",
+    "semantic_hash": "c1d74bf48512052f9e9d143c02315914"
+  },
+  "firebase-app/src/lib/theme/teams.ts": {
+    "mtime": 1796805212.67,
+    "seen": 1796805438.0553067,
+    "ast_hash": "a8115577eee28a104f03f6c109a4f91c",
+    "semantic_hash": "a8115577eee28a104f03f6c109a4f91c"
+  },
+  "firebase-app/src/lib/theme/themeSwitch.ts": {
+    "mtime": 1796805212.683,
+    "seen": 1796805438.0553517,
+    "ast_hash": "f145d475ad53e9d9bb4de57888320d2f",
+    "semantic_hash": "f145d475ad53e9d9bb4de57888320d2f"
+  },
+  "firebase-app/src/lib/theme/tiers.ts": {
+    "mtime": 1796805212.696,
+    "seen": 1796805438.0553968,
+    "ast_hash": "910caec6e04d3f2e43fc5cc8779e6529",
+    "semantic_hash": "910caec6e04d3f2e43fc5cc8779e6529"
+  },
+  "firebase-app/src/main.tsx": {
+    "mtime": 1796805212.708,
+    "seen": 1796805438.0554414,
+    "ast_hash": "86e65209584a832d96daf80fae216c37",
+    "semantic_hash": "86e65209584a832d96daf80fae216c37"
+  },
+  "firebase-app/src/pages/AgeCheckPage.tsx": {
+    "mtime": 1796805212.732,
+    "seen": 1796805438.055478,
+    "ast_hash": "33e4d4a0741564a781386bf1f09c6f2a",
+    "semantic_hash": "33e4d4a0741564a781386bf1f09c6f2a"
+  },
+  "firebase-app/src/pages/AuthPage.tsx": {
+    "mtime": 1796805212.746,
+    "seen": 1796805438.0555215,
+    "ast_hash": "80077c8b78846c1687dc545d755ee3ef",
+    "semantic_hash": "80077c8b78846c1687dc545d755ee3ef"
+  },
+  "firebase-app/src/pages/DailyPage.tsx": {
+    "mtime": 1796805212.761,
+    "seen": 1796805438.0555623,
+    "ast_hash": "96f95545efba01e0bef3ac615fecfc57",
+    "semantic_hash": "96f95545efba01e0bef3ac615fecfc57"
+  },
+  "firebase-app/src/pages/GuardianPage.tsx": {
+    "mtime": 1796805212.777,
+    "seen": 1796805438.0556033,
+    "ast_hash": "c523c18f23ab8ef201a5e1a1f3c79d01",
+    "semantic_hash": "c523c18f23ab8ef201a5e1a1f3c79d01"
+  },
+  "firebase-app/src/pages/HomePage.tsx": {
+    "mtime": 1796805212.795,
+    "seen": 1796805438.0556436,
+    "ast_hash": "f1e5c2b5f33a15ad40f5889ec2475966",
+    "semantic_hash": "f1e5c2b5f33a15ad40f5889ec2475966"
+  },
+  "firebase-app/src/pages/InvitePage.tsx": {
+    "mtime": 1796805212.808,
+    "seen": 1796805438.0556839,
+    "ast_hash": "770804dfcf57687936f895483aa18035",
+    "semantic_hash": "770804dfcf57687936f895483aa18035"
+  },
+  "firebase-app/src/pages/LegalPage.tsx": {
+    "mtime": 1796805212.822,
+    "seen": 1796805438.0557249,
+    "ast_hash": "92475f147910108e0d2dd4ea2bd87651",
+    "semantic_hash": "92475f147910108e0d2dd4ea2bd87651"
+  },
+  "firebase-app/src/pages/LevelTestPage.tsx": {
+    "mtime": 1796805212.835,
+    "seen": 1796805438.0557659,
+    "ast_hash": "5977e55ba0e02cc6d094efd0f1e2f2bd",
+    "semantic_hash": "5977e55ba0e02cc6d094efd0f1e2f2bd"
+  },
+  "firebase-app/src/pages/NewsPage.tsx": {
+    "mtime": 1796805212.849,
+    "seen": 1796805438.055808,
+    "ast_hash": "fbb36b0e80499d29296e93fa10797d4f",
+    "semantic_hash": "fbb36b0e80499d29296e93fa10797d4f"
+  },
+  "firebase-app/src/pages/NotesPage.tsx": {
+    "mtime": 1796805212.863,
+    "seen": 1796805438.0558486,
+    "ast_hash": "8896d54307a4c544eb5c5e7ae61d8d5c",
+    "semantic_hash": "8896d54307a4c544eb5c5e7ae61d8d5c"
+  },
+  "firebase-app/src/pages/NoticesPage.tsx": {
+    "mtime": 1796805212.879,
+    "seen": 1796805438.05589,
+    "ast_hash": "43029e555de919a602f02e1fa04eda36",
+    "semantic_hash": "43029e555de919a602f02e1fa04eda36"
+  },
+  "firebase-app/src/pages/OfficialPage.tsx": {
+    "mtime": 1796805212.893,
+    "seen": 1796805438.0559306,
+    "ast_hash": "4972777c3c6342dc4523031899fa93cf",
+    "semantic_hash": "4972777c3c6342dc4523031899fa93cf"
+  },
+  "firebase-app/src/pages/PlayPage.tsx": {
+    "mtime": 1796805212.908,
+    "seen": 1796805438.0559716,
+    "ast_hash": "74b2b82594960b95b787f388c8fe7a3f",
+    "semantic_hash": "74b2b82594960b95b787f388c8fe7a3f"
+  },
+  "firebase-app/src/pages/ProfileSetupPage.tsx": {
+    "mtime": 1796805212.931,
+    "seen": 1796805438.0560124,
+    "ast_hash": "e0d38d2fa3b80ac03d82d6159e81db68",
+    "semantic_hash": "e0d38d2fa3b80ac03d82d6159e81db68"
+  },
+  "firebase-app/src/pages/RankingPage.tsx": {
+    "mtime": 1796805212.947,
+    "seen": 1796805438.0560527,
+    "ast_hash": "3523bae14187cd940150356a388998ac",
+    "semantic_hash": "3523bae14187cd940150356a388998ac"
+  },
+  "firebase-app/src/pages/ResetPage.tsx": {
+    "mtime": 1796805212.963,
+    "seen": 1796805438.0560925,
+    "ast_hash": "ee8b35f1bc6074d6aff38eb5dd8264fd",
+    "semantic_hash": "ee8b35f1bc6074d6aff38eb5dd8264fd"
+  },
+  "firebase-app/src/pages/RoomLobbyPage.tsx": {
+    "mtime": 1796805212.977,
+    "seen": 1796805438.0561328,
+    "ast_hash": "527d80fa6ac8afa37f2e3af1f8fad7ce",
+    "semantic_hash": "527d80fa6ac8afa37f2e3af1f8fad7ce"
+  },
+  "firebase-app/src/pages/RoomPage.tsx": {
+    "mtime": 1796805212.991,
+    "seen": 1796805438.0561733,
+    "ast_hash": "bd8f27ad476d3c078ae4156fbbffc6db",
+    "semantic_hash": "bd8f27ad476d3c078ae4156fbbffc6db"
+  },
+  "firebase-app/src/pages/SettingsPage.tsx": {
+    "mtime": 1796805213.005,
+    "seen": 1796805438.0562148,
+    "ast_hash": "9002ceb661a354cded43f51534649c69",
+    "semantic_hash": "9002ceb661a354cded43f51534649c69"
+  },
+  "firebase-app/src/pages/SquadLeaguePage.tsx": {
+    "mtime": 1796805213.02,
+    "seen": 1796805438.0562549,
+    "ast_hash": "f7cab58af7ed513bbeb8971e9c8057d3",
+    "semantic_hash": "f7cab58af7ed513bbeb8971e9c8057d3"
+  },
+  "firebase-app/src/pages/SquadPage.tsx": {
+    "mtime": 1796805213.043,
+    "seen": 1796805438.0562966,
+    "ast_hash": "2e592f142d4eb7790e5122753cf71bfc",
+    "semantic_hash": "2e592f142d4eb7790e5122753cf71bfc"
+  },
+  "firebase-app/src/pages/YesterdayPage.tsx": {
+    "mtime": 1796805213.06,
+    "seen": 1796805438.0563376,
+    "ast_hash": "8ace0435a5594db7481aac55fc3e685b",
+    "semantic_hash": "8ace0435a5594db7481aac55fc3e685b"
+  },
+  "firebase-app/src/toss/NoAd.tsx": {
+    "mtime": 1796805213.084,
+    "seen": 1796805438.056379,
+    "ast_hash": "ff1e8158e0b3680b90d912b201fe5364",
+    "semantic_hash": "ff1e8158e0b3680b90d912b201fe5364"
+  },
+  "firebase-app/src/toss/TossApp.tsx": {
+    "mtime": 1796805213.1,
+    "seen": 1796805438.0564206,
+    "ast_hash": "7a9b850538061d591adab41e8dbd8e3b",
+    "semantic_hash": "7a9b850538061d591adab41e8dbd8e3b"
+  },
+  "firebase-app/src/toss/TossHeader.tsx": {
+    "mtime": 1796805213.115,
+    "seen": 1796805438.056461,
+    "ast_hash": "f0d11b74d0fd958a6911cde6da8c6f42",
+    "semantic_hash": "f0d11b74d0fd958a6911cde6da8c6f42"
+  },
+  "firebase-app/src/toss/TossHome.tsx": {
+    "mtime": 1796805213.128,
+    "seen": 1796805438.056502,
+    "ast_hash": "fc7b79a72e39d96ea004b01a4b9f2789",
+    "semantic_hash": "fc7b79a72e39d96ea004b01a4b9f2789"
+  },
+  "firebase-app/src/toss/features.ts": {
+    "mtime": 1796805213.142,
+    "seen": 1796805438.0565424,
+    "ast_hash": "dadde56ad57679d2f1a013dbbee3e551",
+    "semantic_hash": "dadde56ad57679d2f1a013dbbee3e551"
+  },
+  "firebase-app/src/toss/firebaseAuth.ts": {
+    "mtime": 1796805213.155,
+    "seen": 1796805438.0565827,
+    "ast_hash": "c3a1ee1416eff4f213a2697934467811",
+    "semantic_hash": "c3a1ee1416eff4f213a2697934467811"
+  },
+  "firebase-app/src/toss/main.tsx": {
+    "mtime": 1796805213.17,
+    "seen": 1796805438.0566237,
+    "ast_hash": "b92a3c15f9e33a28e6a23c99bb83408d",
+    "semantic_hash": "b92a3c15f9e33a28e6a23c99bb83408d"
+  },
+  "firebase-app/src/toss/share.ts": {
+    "mtime": 1796805213.191,
+    "seen": 1796805438.0566633,
+    "ast_hash": "7ab1fd82f44f5047606bba2b7d197208",
+    "semantic_hash": "7ab1fd82f44f5047606bba2b7d197208"
+  },
+  "firebase-app/src/toss/toss.css": {
+    "mtime": 1796805213.21,
+    "seen": 1796805438.0567038,
+    "ast_hash": "8791225324623ef593f3905a00afdf33",
+    "semantic_hash": "8791225324623ef593f3905a00afdf33",
+    "ast_empty": true
+  },
+  "firebase-app/tests/e2e/admin.spec.ts": {
+    "mtime": 1796805213.246,
+    "seen": 1796805438.0567057,
+    "ast_hash": "e3566c41ec4b8d4dd650a0d0d5143407",
+    "semantic_hash": "e3566c41ec4b8d4dd650a0d0d5143407"
+  },
+  "firebase-app/tests/e2e/age.spec.ts": {
+    "mtime": 1796805213.261,
+    "seen": 1796805438.056748,
+    "ast_hash": "cf4bf4aee645ed64c8d357f19c074847",
+    "semantic_hash": "cf4bf4aee645ed64c8d357f19c074847"
+  },
+  "firebase-app/tests/e2e/auth.spec.ts": {
+    "mtime": 1796805213.277,
+    "seen": 1796805438.056789,
+    "ast_hash": "6c6ac1936746c1fb6d54b989d6dceff9",
+    "semantic_hash": "6c6ac1936746c1fb6d54b989d6dceff9"
+  },
+  "firebase-app/tests/e2e/chance.spec.ts": {
+    "mtime": 1796805213.292,
+    "seen": 1796805438.0568297,
+    "ast_hash": "a618d27643cff542a35e34a603e2d2fa",
+    "semantic_hash": "a618d27643cff542a35e34a603e2d2fa"
+  },
+  "firebase-app/tests/e2e/daily.spec.ts": {
+    "mtime": 1796805213.307,
+    "seen": 1796805438.0568707,
+    "ast_hash": "9a5fa20039b912a1f7b5dacc3cd86881",
+    "semantic_hash": "9a5fa20039b912a1f7b5dacc3cd86881"
+  },
+  "firebase-app/tests/e2e/display.spec.ts": {
+    "mtime": 1796805213.321,
+    "seen": 1796805438.0569117,
+    "ast_hash": "dfd0c39539cb86a33fdc8b49766b0a4c",
+    "semantic_hash": "dfd0c39539cb86a33fdc8b49766b0a4c"
+  },
+  "firebase-app/tests/e2e/effects.spec.ts": {
+    "mtime": 1796805213.336,
+    "seen": 1796805438.0569522,
+    "ast_hash": "2848e826c1e20404a5b1194c15484e5a",
+    "semantic_hash": "2848e826c1e20404a5b1194c15484e5a"
+  },
+  "firebase-app/tests/e2e/engagement.spec.ts": {
+    "mtime": 1796805213.35,
+    "seen": 1796805438.0569928,
+    "ast_hash": "a20e3bd945e293c7eab34ea4d7e4157e",
+    "semantic_hash": "a20e3bd945e293c7eab34ea4d7e4157e"
+  },
+  "firebase-app/tests/e2e/game.spec.ts": {
+    "mtime": 1796805213.365,
+    "seen": 1796805438.057033,
+    "ast_hash": "c51b47e1d479279e7e8584121ee410eb",
+    "semantic_hash": "c51b47e1d479279e7e8584121ee410eb"
+  },
+  "firebase-app/tests/e2e/helpers.ts": {
+    "mtime": 1796805213.386,
+    "seen": 1796805438.0570734,
+    "ast_hash": "897da942bbc8cf5ad97d22ba83ac45c9",
+    "semantic_hash": "897da942bbc8cf5ad97d22ba83ac45c9"
+  },
+  "firebase-app/tests/e2e/hints.spec.ts": {
+    "mtime": 1796805213.399,
+    "seen": 1796805438.0571141,
+    "ast_hash": "1ec70bae894e4fe8d55b39afe89a5fbc",
+    "semantic_hash": "1ec70bae894e4fe8d55b39afe89a5fbc"
+  },
+  "firebase-app/tests/e2e/home-motion.spec.ts": {
+    "mtime": 1796805213.412,
+    "seen": 1796805438.057155,
+    "ast_hash": "f6411c4b4f142431477d47db9b0106a6",
+    "semantic_hash": "f6411c4b4f142431477d47db9b0106a6"
+  },
+  "firebase-app/tests/e2e/invite.spec.ts": {
+    "mtime": 1796805213.425,
+    "seen": 1796805438.0571961,
+    "ast_hash": "fc658e51e3628490fb5a483e89920c55",
+    "semantic_hash": "fc658e51e3628490fb5a483e89920c55"
+  },
+  "firebase-app/tests/e2e/kbo-admin.spec.ts": {
+    "mtime": 1796805213.439,
+    "seen": 1796805438.0572362,
+    "ast_hash": "124f8557f44c9021c2984ebe5bfb1a66",
+    "semantic_hash": "124f8557f44c9021c2984ebe5bfb1a66"
+  },
+  "firebase-app/tests/e2e/kbo-quiz.spec.ts": {
+    "mtime": 1796805213.453,
+    "seen": 1796805438.0572762,
+    "ast_hash": "55ea580d91ac7d7f38f79713dab5de4b",
+    "semantic_hash": "55ea580d91ac7d7f38f79713dab5de4b"
+  },
+  "firebase-app/tests/e2e/motion.spec.ts": {
+    "mtime": 1796805213.466,
+    "seen": 1796805438.0573165,
+    "ast_hash": "ce61fe0b5762f6bc5c169ecc9ee17e69",
+    "semantic_hash": "ce61fe0b5762f6bc5c169ecc9ee17e69"
+  },
+  "firebase-app/tests/e2e/news.spec.ts": {
+    "mtime": 1796805213.479,
+    "seen": 1796805438.0573583,
+    "ast_hash": "4f0f67f2a62f2977dbf5c0f8770f9212",
+    "semantic_hash": "4f0f67f2a62f2977dbf5c0f8770f9212"
+  },
+  "firebase-app/tests/e2e/official.spec.ts": {
+    "mtime": 1796805213.492,
+    "seen": 1796805438.057399,
+    "ast_hash": "6535d3683edfadcca69958154bca82bd",
+    "semantic_hash": "6535d3683edfadcca69958154bca82bd"
+  },
+  "firebase-app/tests/e2e/profile.spec.ts": {
+    "mtime": 1796805213.504,
+    "seen": 1796805438.0574405,
+    "ast_hash": "9b829cc8afb178bd9ab480f81f50292b",
+    "semantic_hash": "9b829cc8afb178bd9ab480f81f50292b"
+  },
+  "firebase-app/tests/e2e/pwa.spec.ts": {
+    "mtime": 1796805213.518,
+    "seen": 1796805438.0574822,
+    "ast_hash": "ed13dd75b9af09757a3f57c58c546d5f",
+    "semantic_hash": "ed13dd75b9af09757a3f57c58c546d5f"
+  },
+  "firebase-app/tests/e2e/room.spec.ts": {
+    "mtime": 1796805213.532,
+    "seen": 1796805438.057523,
+    "ast_hash": "12014d8511682f1d4fd06d95405d6c81",
+    "semantic_hash": "12014d8511682f1d4fd06d95405d6c81"
+  },
+  "firebase-app/tests/e2e/signup-boost.spec.ts": {
+    "mtime": 1796805213.546,
+    "seen": 1796805438.057564,
+    "ast_hash": "b3c30477be1d6bc7881d601b0a22fa1e",
+    "semantic_hash": "b3c30477be1d6bc7881d601b0a22fa1e"
+  },
+  "firebase-app/tests/e2e/squad.spec.ts": {
+    "mtime": 1796805213.561,
+    "seen": 1796805438.0576057,
+    "ast_hash": "c484f54470ff621b1a913b4addcc80fe",
+    "semantic_hash": "c484f54470ff621b1a913b4addcc80fe"
+  },
+  "firebase-app/tests/e2e/usage.spec.ts": {
+    "mtime": 1796805213.575,
+    "seen": 1796805438.057646,
+    "ast_hash": "429b4cd1f2b54e27e9b11174aebeaf6c",
+    "semantic_hash": "429b4cd1f2b54e27e9b11174aebeaf6c"
+  },
+  "firebase-app/tests/fixtures/kboGames.ts": {
+    "mtime": 1796805213.599,
+    "seen": 1796805438.0576866,
+    "ast_hash": "d85720acc8b502f3426241fdba491a3b",
+    "semantic_hash": "d85720acc8b502f3426241fdba491a3b"
+  },
+  "firebase-app/tests/ops/admin.test.ts": {
+    "mtime": 1796805213.621,
+    "seen": 1796805438.0577285,
+    "ast_hash": "4728cab9449a93cebc36b9a7617dc262",
+    "semantic_hash": "4728cab9449a93cebc36b9a7617dc262"
+  },
+  "firebase-app/tests/ops/adminTasks.test.ts": {
+    "mtime": 1796805213.635,
+    "seen": 1796805438.0577714,
+    "ast_hash": "493977bed95a6286166f1154482041f2",
+    "semantic_hash": "493977bed95a6286166f1154482041f2"
+  },
+  "firebase-app/tests/ops/cleanup.test.ts": {
+    "mtime": 1796805213.647,
+    "seen": 1796805438.0578125,
+    "ast_hash": "15f2209e62a7e443e12805848e19a92d",
+    "semantic_hash": "15f2209e62a7e443e12805848e19a92d"
+  },
+  "firebase-app/tests/ops/invite.test.ts": {
+    "mtime": 1796805213.688,
+    "seen": 1796805438.057853,
+    "ast_hash": "a67224dcd0dc98004e2d21b560876f56",
+    "semantic_hash": "a67224dcd0dc98004e2d21b560876f56"
+  },
+  "firebase-app/tests/ops/kbo.test.ts": {
+    "mtime": 1796805213.703,
+    "seen": 1796805438.0578947,
+    "ast_hash": "658e3100529caca1f2a74ba552580642",
+    "semantic_hash": "658e3100529caca1f2a74ba552580642"
+  },
+  "firebase-app/tests/ops/monthly.test.ts": {
+    "mtime": 1796805213.718,
+    "seen": 1796805438.057935,
+    "ast_hash": "f65a0c481ba02c0ee0b1171830c27579",
+    "semantic_hash": "f65a0c481ba02c0ee0b1171830c27579"
+  },
+  "firebase-app/tests/ops/news.test.ts": {
+    "mtime": 1796805213.733,
+    "seen": 1796805438.0579753,
+    "ast_hash": "3668a41ba746d119e56df6de36d9cf38",
+    "semantic_hash": "3668a41ba746d119e56df6de36d9cf38"
+  },
+  "firebase-app/tests/ops/newsFeed.test.ts": {
+    "mtime": 1796805213.747,
+    "seen": 1796805438.0580168,
+    "ast_hash": "e324567c5e5b301d2f81724b028cabd4",
+    "semantic_hash": "e324567c5e5b301d2f81724b028cabd4"
+  },
+  "firebase-app/tests/ops/official.test.ts": {
+    "mtime": 1796805213.762,
+    "seen": 1796805438.0580575,
+    "ast_hash": "40370685985548c615135cc1a30792f8",
+    "semantic_hash": "40370685985548c615135cc1a30792f8"
+  },
+  "firebase-app/tests/ops/squad.test.ts": {
+    "mtime": 1796805213.777,
+    "seen": 1796805438.0580978,
+    "ast_hash": "6abe19bcea660c62f81295d4ff4f96dd",
+    "semantic_hash": "6abe19bcea660c62f81295d4ff4f96dd"
+  },
+  "firebase-app/tests/ops/wallet.test.ts": {
+    "mtime": 1796805213.791,
+    "seen": 1796805438.058139,
+    "ast_hash": "b6a1386ec2cffc980e2d871dca68b393",
+    "semantic_hash": "b6a1386ec2cffc980e2d871dca68b393"
+  },
+  "firebase-app/tests/rules/acquisition.test.ts": {
+    "mtime": 1796805213.816,
+    "seen": 1796805438.0581796,
+    "ast_hash": "4658ef69de7c2000a7e0a33d7bc8c7ba",
+    "semantic_hash": "4658ef69de7c2000a7e0a33d7bc8c7ba"
+  },
+  "firebase-app/tests/rules/admin-prototype.test.ts": {
+    "mtime": 1796805213.831,
+    "seen": 1796805438.0582232,
+    "ast_hash": "d561997aa59f048641a2bdb1d34a76d9",
+    "semantic_hash": "d561997aa59f048641a2bdb1d34a76d9"
+  },
+  "firebase-app/tests/rules/admin.test.ts": {
+    "mtime": 1796805213.846,
+    "seen": 1796805438.0582647,
+    "ast_hash": "f36235c25693ebeaf8ac1ddcb8680e06",
+    "semantic_hash": "f36235c25693ebeaf8ac1ddcb8680e06"
+  },
+  "firebase-app/tests/rules/engagement.test.ts": {
+    "mtime": 1796805213.861,
+    "seen": 1796805438.0583363,
+    "ast_hash": "906528b3474a2d11ef7676fd1474635c",
+    "semantic_hash": "906528b3474a2d11ef7676fd1474635c"
+  },
+  "firebase-app/tests/rules/invite.test.ts": {
+    "mtime": 1796805213.875,
+    "seen": 1796805438.0583782,
+    "ast_hash": "e1d6cb66929871e4f5cc8f681f05d80a",
+    "semantic_hash": "e1d6cb66929871e4f5cc8f681f05d80a"
+  },
+  "firebase-app/tests/rules/kbo.test.ts": {
+    "mtime": 1796805213.888,
+    "seen": 1796805438.0584192,
+    "ast_hash": "134867ed9ee377c6f548e711257ee79e",
+    "semantic_hash": "134867ed9ee377c6f548e711257ee79e"
+  },
+  "firebase-app/tests/rules/newsFeed.test.ts": {
+    "mtime": 1796805213.904,
+    "seen": 1796805438.058459,
+    "ast_hash": "1ece9a40206f420855b3b4a155ce78f4",
+    "semantic_hash": "1ece9a40206f420855b3b4a155ce78f4"
+  },
+  "firebase-app/tests/rules/official-prototype.test.ts": {
+    "mtime": 1796805213.921,
+    "seen": 1796805438.0585,
+    "ast_hash": "4aed27ccb7b2d52d518809d574005aff",
+    "semantic_hash": "4aed27ccb7b2d52d518809d574005aff"
+  },
+  "firebase-app/tests/rules/official.test.ts": {
+    "mtime": 1796805213.936,
+    "seen": 1796805438.0585415,
+    "ast_hash": "6f37d874101603e9f73a15bc9090b74d",
+    "semantic_hash": "6f37d874101603e9f73a15bc9090b74d"
+  },
+  "firebase-app/tests/rules/profile.test.ts": {
+    "mtime": 1796805213.951,
+    "seen": 1796805438.0585816,
+    "ast_hash": "51214f29cc96da174a360508c8db5cca",
+    "semantic_hash": "51214f29cc96da174a360508c8db5cca"
+  },
+  "firebase-app/tests/rules/records.test.ts": {
+    "mtime": 1796805213.966,
+    "seen": 1796805438.0586243,
+    "ast_hash": "27c5bcfb321f0c76cc862be25d2f859f",
+    "semantic_hash": "27c5bcfb321f0c76cc862be25d2f859f"
+  },
+  "firebase-app/tests/rules/rooms.test.ts": {
+    "mtime": 1796805213.98,
+    "seen": 1796805438.058665,
+    "ast_hash": "0750b3faefcac41455c95b8cb2a337ea",
+    "semantic_hash": "0750b3faefcac41455c95b8cb2a337ea"
+  },
+  "firebase-app/tests/rules/setup.ts": {
+    "mtime": 1796805213.993,
+    "seen": 1796805438.058705,
+    "ast_hash": "1c5d2c43b2a3dd6af21f97aa2c57999c",
+    "semantic_hash": "1c5d2c43b2a3dd6af21f97aa2c57999c"
+  },
+  "firebase-app/tests/rules/squad.test.ts": {
+    "mtime": 1796805214.009,
+    "seen": 1796805438.0587459,
+    "ast_hash": "566adf0e17b278c6cb72f48a624799ca",
+    "semantic_hash": "566adf0e17b278c6cb72f48a624799ca"
+  },
+  "firebase-app/tests/rules/users.test.ts": {
+    "mtime": 1796805214.025,
+    "seen": 1796805438.0587869,
+    "ast_hash": "6f71249fc2582a67851e6d55cac9dad2",
+    "semantic_hash": "6f71249fc2582a67851e6d55cac9dad2"
+  },
+  "firebase-app/tests/rules/wallet.test.ts": {
+    "mtime": 1796805214.038,
+    "seen": 1796805438.0588284,
+    "ast_hash": "9b874b0e8fc9043da49bd6617fa2678a",
+    "semantic_hash": "9b874b0e8fc9043da49bd6617fa2678a"
+  },
+  "firebase-app/tests/toss/toss.spec.ts": {
+    "mtime": 1796805214.062,
+    "seen": 1796805438.0588684,
+    "ast_hash": "b94b88065c7731e1cc901aca27dda0c3",
+    "semantic_hash": "b94b88065c7731e1cc901aca27dda0c3"
+  },
+  "firebase-app/tests/unit/achievements/rules.test.ts": {
+    "mtime": 1796805214.096,
+    "seen": 1796805438.05891,
+    "ast_hash": "55854307f319522270d05231411115d9",
+    "semantic_hash": "55854307f319522270d05231411115d9"
+  },
+  "firebase-app/tests/unit/admin.test.ts": {
+    "mtime": 1796805214.108,
+    "seen": 1796805438.0589588,
+    "ast_hash": "ce9133d84b5406cf2e1cb802fcae84cd",
+    "semantic_hash": "ce9133d84b5406cf2e1cb802fcae84cd"
+  },
+  "firebase-app/tests/unit/adminMembers.test.ts": {
+    "mtime": 1796805214.121,
+    "seen": 1796805438.0590003,
+    "ast_hash": "0499e4d063dd8202476c48d5cf087a9a",
+    "semantic_hash": "0499e4d063dd8202476c48d5cf087a9a"
+  },
+  "firebase-app/tests/unit/adminViews.test.ts": {
+    "mtime": 1796805214.135,
+    "seen": 1796805438.0590425,
+    "ast_hash": "271b444a6be21ea64630e0016f9d6c40",
+    "semantic_hash": "271b444a6be21ea64630e0016f9d6c40"
+  },
+  "firebase-app/tests/unit/ads.test.ts": {
+    "mtime": 1796805214.149,
+    "seen": 1796805438.0590832,
+    "ast_hash": "281bcfc4cd437a508f51475f0a93f150",
+    "semantic_hash": "281bcfc4cd437a508f51475f0a93f150"
+  },
+  "firebase-app/tests/unit/attendance.test.ts": {
+    "mtime": 1796805214.162,
+    "seen": 1796805438.0591245,
+    "ast_hash": "c2a8667eb8b59f84592d3c609519f57c",
+    "semantic_hash": "c2a8667eb8b59f84592d3c609519f57c"
+  },
+  "firebase-app/tests/unit/auth/auth.test.ts": {
+    "mtime": 1796805214.189,
+    "seen": 1796805438.0591655,
+    "ast_hash": "591f25960d38981cc76828efc949d3da",
+    "semantic_hash": "591f25960d38981cc76828efc949d3da"
+  },
+  "firebase-app/tests/unit/auth/returnTo.test.ts": {
+    "mtime": 1796805214.203,
+    "seen": 1796805438.0592132,
+    "ast_hash": "e7e2ece3ca3bb6b1f22705fe5dfc79a8",
+    "semantic_hash": "e7e2ece3ca3bb6b1f22705fe5dfc79a8"
+  },
+  "firebase-app/tests/unit/authDomain.test.ts": {
+    "mtime": 1796805214.214,
+    "seen": 1796805438.0592592,
+    "ast_hash": "2bfd925f7b40a0c26945199e3df57532",
+    "semantic_hash": "2bfd925f7b40a0c26945199e3df57532"
+  },
+  "firebase-app/tests/unit/chance.test.ts": {
+    "mtime": 1796805214.231,
+    "seen": 1796805438.059301,
+    "ast_hash": "e98a641c8867a561197df2e56f0c4306",
+    "semantic_hash": "e98a641c8867a561197df2e56f0c4306"
+  },
+  "firebase-app/tests/unit/cleanupCmd.test.ts": {
+    "mtime": 1796805214.244,
+    "seen": 1796805438.0593417,
+    "ast_hash": "3e9a070512aaa9a671b8e52db9796c2b",
+    "semantic_hash": "3e9a070512aaa9a671b8e52db9796c2b"
+  },
+  "firebase-app/tests/unit/content/questions.test.ts": {
+    "mtime": 1796805214.27,
+    "seen": 1796805438.0593822,
+    "ast_hash": "909cca69a43603e180357e4cf6a33ba9",
+    "semantic_hash": "909cca69a43603e180357e4cf6a33ba9"
+  },
+  "firebase-app/tests/unit/dailyStats.test.ts": {
+    "mtime": 1796805214.283,
+    "seen": 1796805438.0594277,
+    "ast_hash": "3ba8ec1a73969bd459dd2d471b975e8c",
+    "semantic_hash": "3ba8ec1a73969bd459dd2d471b975e8c"
+  },
+  "firebase-app/tests/unit/data/keys.test.ts": {
+    "mtime": 1796805214.307,
+    "seen": 1796805438.059469,
+    "ast_hash": "153f42aea915d33b7ece27c2a9cb5c39",
+    "semantic_hash": "153f42aea915d33b7ece27c2a9cb5c39"
+  },
+  "firebase-app/tests/unit/deploy.test.ts": {
+    "mtime": 1796805214.321,
+    "seen": 1796805438.0595164,
+    "ast_hash": "51c1d59209fb3b236ae7f92c5fb1bc23",
+    "semantic_hash": "51c1d59209fb3b236ae7f92c5fb1bc23"
+  },
+  "firebase-app/tests/unit/design/contrast.test.ts": {
+    "mtime": 1796805214.351,
+    "seen": 1796805438.059559,
+    "ast_hash": "185b7fbd62c6be0dca0fa6b919e8f44a",
+    "semantic_hash": "185b7fbd62c6be0dca0fa6b919e8f44a"
+  },
+  "firebase-app/tests/unit/display.test.ts": {
+    "mtime": 1796805214.364,
+    "seen": 1796805438.059605,
+    "ast_hash": "27ce33b603fbe2b2804bcb7c76f8e00d",
+    "semantic_hash": "27ce33b603fbe2b2804bcb7c76f8e00d"
+  },
+  "firebase-app/tests/unit/effects.test.ts": {
+    "mtime": 1796805214.378,
+    "seen": 1796805438.0596452,
+    "ast_hash": "fd6153cd7f436405a45b6e7f83e478f8",
+    "semantic_hash": "fd6153cd7f436405a45b6e7f83e478f8"
+  },
+  "firebase-app/tests/unit/engine/atBat.test.ts": {
+    "mtime": 1796805214.405,
+    "seen": 1796805438.0596862,
+    "ast_hash": "054e05ed51a8a957dcf7bd02c5017762",
+    "semantic_hash": "054e05ed51a8a957dcf7bd02c5017762"
+  },
+  "firebase-app/tests/unit/engine/boxScore.test.ts": {
+    "mtime": 1796805214.418,
+    "seen": 1796805438.059732,
+    "ast_hash": "f08e738105cb6f6536c0b822f706ac42",
+    "semantic_hash": "f08e738105cb6f6536c0b822f706ac42"
+  },
+  "firebase-app/tests/unit/engine/runners.test.ts": {
+    "mtime": 1796805214.433,
+    "seen": 1796805438.0597768,
+    "ast_hash": "dff2db671055680a6fff2be8491918aa",
+    "semantic_hash": "dff2db671055680a6fff2be8491918aa"
+  },
+  "firebase-app/tests/unit/engine/session.test.ts": {
+    "mtime": 1796805214.447,
+    "seen": 1796805438.0598218,
+    "ast_hash": "5773ba7c023938502398bd542a2ee65e",
+    "semantic_hash": "5773ba7c023938502398bd542a2ee65e"
+  },
+  "firebase-app/tests/unit/game/daily.test.ts": {
+    "mtime": 1796805214.47,
+    "seen": 1796805438.0598664,
+    "ast_hash": "53eec45cfecd5d1db4c920007dc92cb2",
+    "semantic_hash": "53eec45cfecd5d1db4c920007dc92cb2"
+  },
+  "firebase-app/tests/unit/game/firstAtBat.test.ts": {
+    "mtime": 1796805214.483,
+    "seen": 1796805438.0599117,
+    "ast_hash": "38528ab92e3d0013af94073418ed781b",
+    "semantic_hash": "38528ab92e3d0013af94073418ed781b"
+  },
+  "firebase-app/tests/unit/game/hints.test.ts": {
+    "mtime": 1796805214.499,
+    "seen": 1796805438.0599573,
+    "ast_hash": "0cd87bee96840d4d51304878c504719e",
+    "semantic_hash": "0cd87bee96840d4d51304878c504719e"
+  },
+  "firebase-app/tests/unit/game/labels.test.ts": {
+    "mtime": 1796805214.512,
+    "seen": 1796805438.0600019,
+    "ast_hash": "b4bf147c78f3341cd0e220103f6488d2",
+    "semantic_hash": "b4bf147c78f3341cd0e220103f6488d2"
+  },
+  "firebase-app/tests/unit/game/level.test.ts": {
+    "mtime": 1796805214.524,
+    "seen": 1796805438.0600476,
+    "ast_hash": "a88fa349e9102af587b5abfd8ff4cb55",
+    "semantic_hash": "a88fa349e9102af587b5abfd8ff4cb55"
+  },
+  "firebase-app/tests/unit/game/match.test.ts": {
+    "mtime": 1796805214.539,
+    "seen": 1796805438.060093,
+    "ast_hash": "4dbe1ac1d29a36bc5b02033ebf92fdbc",
+    "semantic_hash": "4dbe1ac1d29a36bc5b02033ebf92fdbc"
+  },
+  "firebase-app/tests/unit/game/nickname.test.ts": {
+    "mtime": 1796805214.553,
+    "seen": 1796805438.0601368,
+    "ast_hash": "792e8b5c67dc41bb4e95e8b837c10106",
+    "semantic_hash": "792e8b5c67dc41bb4e95e8b837c10106"
+  },
+  "firebase-app/tests/unit/growth/acquisition.test.ts": {
+    "mtime": 1796805214.576,
+    "seen": 1796805438.0601826,
+    "ast_hash": "29da8d289934058891e00277e9f57fa8",
+    "semantic_hash": "29da8d289934058891e00277e9f57fa8"
+  },
+  "firebase-app/tests/unit/growth/invite.test.ts": {
+    "mtime": 1796805214.591,
+    "seen": 1796805438.060233,
+    "ast_hash": "c200077b6306d8cb183f309c82913844",
+    "semantic_hash": "c200077b6306d8cb183f309c82913844"
+  },
+  "firebase-app/tests/unit/guestLimit.test.ts": {
+    "mtime": 1796805214.611,
+    "seen": 1796805438.0602775,
+    "ast_hash": "604989f12d072bac5afdc56b7bf0289e",
+    "semantic_hash": "604989f12d072bac5afdc56b7bf0289e"
+  },
+  "firebase-app/tests/unit/heroSky.test.ts": {
+    "mtime": 1796805214.624,
+    "seen": 1796805438.0603178,
+    "ast_hash": "a7994dcf5ea9cd9fe25f712d1efdc827",
+    "semantic_hash": "a7994dcf5ea9cd9fe25f712d1efdc827"
+  },
+  "firebase-app/tests/unit/kbo.test.ts": {
+    "mtime": 1796805214.639,
+    "seen": 1796805438.060358,
+    "ast_hash": "ff362a4ca3697f108497ef2117bb82aa",
+    "semantic_hash": "ff362a4ca3697f108497ef2117bb82aa"
+  },
+  "firebase-app/tests/unit/motionSound.test.ts": {
+    "mtime": 1796805214.659,
+    "seen": 1796805438.060399,
+    "ast_hash": "9c80269409a305c07d44dfb39f044b38",
+    "semantic_hash": "9c80269409a305c07d44dfb39f044b38"
+  },
+  "firebase-app/tests/unit/news.test.ts": {
+    "mtime": 1796805214.671,
+    "seen": 1796805438.0604393,
+    "ast_hash": "638047e835d222a58f24e547907f9c04",
+    "semantic_hash": "638047e835d222a58f24e547907f9c04"
+  },
+  "firebase-app/tests/unit/newsFeed.test.ts": {
+    "mtime": 1796805214.687,
+    "seen": 1796805438.0604796,
+    "ast_hash": "6f8586afb63379ebf34a3936b54dff3c",
+    "semantic_hash": "6f8586afb63379ebf34a3936b54dff3c"
+  },
+  "firebase-app/tests/unit/official.test.ts": {
+    "mtime": 1796805214.701,
+    "seen": 1796805438.0605206,
+    "ast_hash": "cc7f3595efaf543d5310239d68cbec3d",
+    "semantic_hash": "cc7f3595efaf543d5310239d68cbec3d"
+  },
+  "firebase-app/tests/unit/privacy.test.ts": {
+    "mtime": 1796805214.733,
+    "seen": 1796805438.060562,
+    "ast_hash": "e6f971b778eab95a978c2abd15c8e5e9",
+    "semantic_hash": "e6f971b778eab95a978c2abd15c8e5e9"
+  },
+  "firebase-app/tests/unit/profile/validate.test.ts": {
+    "mtime": 1796805214.76,
+    "seen": 1796805438.0606027,
+    "ast_hash": "816d2ec1ec87158544e346830eeb5475",
+    "semantic_hash": "816d2ec1ec87158544e346830eeb5475"
+  },
+  "firebase-app/tests/unit/publicHome.test.ts": {
+    "mtime": 1796805214.775,
+    "seen": 1796805438.0606496,
+    "ast_hash": "c57891b57d9f8365be974004baeb65bd",
+    "semantic_hash": "c57891b57d9f8365be974004baeb65bd"
+  },
+  "firebase-app/tests/unit/pwa.test.ts": {
+    "mtime": 1796805214.791,
+    "seen": 1796805438.0606909,
+    "ast_hash": "cebbf3345dba198091345e73391d62cc",
+    "semantic_hash": "cebbf3345dba198091345e73391d62cc"
+  },
+  "firebase-app/tests/unit/quota.test.ts": {
+    "mtime": 1796805214.806,
+    "seen": 1796805438.0607324,
+    "ast_hash": "08fcdbc1f736e48534ab779e111da028",
+    "semantic_hash": "08fcdbc1f736e48534ab779e111da028"
+  },
+  "firebase-app/tests/unit/room/battle.test.ts": {
+    "mtime": 1796805214.829,
+    "seen": 1796805438.0607731,
+    "ast_hash": "2596506fd016669733c478bb0baf3806",
+    "semantic_hash": "2596506fd016669733c478bb0baf3806"
+  },
+  "firebase-app/tests/unit/roomView.test.ts": {
+    "mtime": 1796805214.841,
+    "seen": 1796805438.0608196,
+    "ast_hash": "7e65c695df40fcfd8c5389b90ded98cc",
+    "semantic_hash": "7e65c695df40fcfd8c5389b90ded98cc"
+  },
+  "firebase-app/tests/unit/signupBoost.test.ts": {
+    "mtime": 1796805214.857,
+    "seen": 1796805438.0608613,
+    "ast_hash": "0d581a3c9eec9eeb7dfad0e8522a5eb4",
+    "semantic_hash": "0d581a3c9eec9eeb7dfad0e8522a5eb4"
+  },
+  "firebase-app/tests/unit/squad.test.ts": {
+    "mtime": 1796805214.872,
+    "seen": 1796805438.0609026,
+    "ast_hash": "7bbaae7009b44118fee52f7827308a39",
+    "semantic_hash": "7bbaae7009b44118fee52f7827308a39"
+  },
+  "firebase-app/tests/unit/startButton.test.ts": {
+    "mtime": 1796805214.886,
+    "seen": 1796805438.0609436,
+    "ast_hash": "dc2d258ebafcd3832df21da8735b0ea4",
+    "semantic_hash": "dc2d258ebafcd3832df21da8735b0ea4"
+  },
+  "firebase-app/tests/unit/theme/color.test.ts": {
+    "mtime": 1796805214.91,
+    "seen": 1796805438.060984,
+    "ast_hash": "54dd9a507e12f4fd119f46025dbc04ce",
+    "semantic_hash": "54dd9a507e12f4fd119f46025dbc04ce"
+  },
+  "firebase-app/tests/unit/theme/palette.test.ts": {
+    "mtime": 1796805214.925,
+    "seen": 1796805438.06103,
+    "ast_hash": "045e2eb2be3b261eaf1e5ed007c5f1bb",
+    "semantic_hash": "045e2eb2be3b261eaf1e5ed007c5f1bb"
+  },
+  "firebase-app/tests/unit/theme/stylePreference.test.ts": {
+    "mtime": 1796805214.938,
+    "seen": 1796805438.0610769,
+    "ast_hash": "6f383f59b7cd0b9db52f1ebf95c8da7b",
+    "semantic_hash": "6f383f59b7cd0b9db52f1ebf95c8da7b"
+  },
+  "firebase-app/tests/unit/theme/styles.test.ts": {
+    "mtime": 1796805214.951,
+    "seen": 1796805438.0611231,
+    "ast_hash": "8282b653155c181d42c67b10c884e4c4",
+    "semantic_hash": "8282b653155c181d42c67b10c884e4c4"
+  },
+  "firebase-app/tests/unit/toss.test.ts": {
+    "mtime": 1796805214.964,
+    "seen": 1796805438.061169,
+    "ast_hash": "7ea7782961a23c3c6a8f85b568e31261",
+    "semantic_hash": "7ea7782961a23c3c6a8f85b568e31261"
+  },
+  "firebase-app/toss/main.tsx": {
+    "mtime": 1796805215.014,
+    "seen": 1796805438.0612102,
+    "ast_hash": "d735a80e144e578688dcb7c5352049f9",
+    "semantic_hash": "d735a80e144e578688dcb7c5352049f9"
+  },
+  "firebase-app/tsconfig.json": {
+    "mtime": 1796805215.028,
+    "seen": 1796805438.0612483,
+    "ast_hash": "b6c00a544652626a5c7928793ee84e62",
+    "semantic_hash": "b6c00a544652626a5c7928793ee84e62"
+  },
+  "firebase-app/vite.admin.config.ts": {
+    "mtime": 1796805215.041,
+    "seen": 1796805438.0612817,
+    "ast_hash": "03b286525813e5860b8d3f15093862ef",
+    "semantic_hash": "03b286525813e5860b8d3f15093862ef"
+  },
+  "firebase-app/vite.config.ts": {
+    "mtime": 1796805215.055,
+    "seen": 1796805438.0613153,
+    "ast_hash": "41e5075ab0ba0a549f0e891885c405bc",
+    "semantic_hash": "41e5075ab0ba0a549f0e891885c405bc"
+  },
+  "firebase-app/vite.toss.config.ts": {
+    "mtime": 1796805215.068,
+    "seen": 1796805438.0613475,
+    "ast_hash": "fade2b14d2a709a4dd98307e59d75ca4",
+    "semantic_hash": "fade2b14d2a709a4dd98307e59d75ca4"
+  },
+  "marketing/.omc/state/sessions/24421918-5e57-4003-b879-9382adaf4980/pre-tool-advisory-throttle.json": {
+    "mtime": 1796805215.137,
+    "seen": 1796805438.0613804,
+    "ast_hash": "be998d5d85c8f48c6d253ab158af9620",
+    "semantic_hash": "be998d5d85c8f48c6d253ab158af9620",
+    "ast_empty": true
+  },
+  "next.config.ts": {
+    "mtime": 1796805215.32,
+    "seen": 1796805438.0613828,
+    "ast_hash": "8bfdad99136b552281a8b3007592e38e",
+    "semantic_hash": "8bfdad99136b552281a8b3007592e38e"
+  },
+  "package.json": {
+    "mtime": 1796805215.371,
+    "seen": 1796805438.061413,
+    "ast_hash": "b113226d0d20cdf4a4da032b55a641df",
+    "semantic_hash": "b113226d0d20cdf4a4da032b55a641df"
+  },
+  "playwright.config.ts": {
+    "mtime": 1796805215.391,
+    "seen": 1796805438.0614426,
+    "ast_hash": "4f1564740e188b3403a322ff1da912b0",
+    "semantic_hash": "4f1564740e188b3403a322ff1da912b0"
+  },
+  "postcss.config.mjs": {
+    "mtime": 1796805215.403,
+    "seen": 1796805438.0614712,
+    "ast_hash": "b8a9de64184494cd59cf7706a7acd250",
+    "semantic_hash": "b8a9de64184494cd59cf7706a7acd250"
+  },
+  "scripts/check-sql.mjs": {
+    "mtime": 1796805215.427,
+    "seen": 1796805438.0615,
+    "ast_hash": "d9130e9e1e72ba781966e6b34f8e6cf7",
+    "semantic_hash": "d9130e9e1e72ba781966e6b34f8e6cf7"
+  },
+  "scripts/content-check.mjs": {
+    "mtime": 1796805215.442,
+    "seen": 1796805438.0615342,
+    "ast_hash": "8ec9677ae104c02204ec26a1ffc15c13",
+    "semantic_hash": "8ec9677ae104c02204ec26a1ffc15c13"
+  },
+  "scripts/db-fingerprint.mjs": {
+    "mtime": 1796805215.468,
+    "seen": 1796805438.061568,
+    "ast_hash": "fda593dc57998d6bd1285b5eeac84af8",
+    "semantic_hash": "fda593dc57998d6bd1285b5eeac84af8"
+  },
+  "scripts/funnel-report.mjs": {
+    "mtime": 1796805215.483,
+    "seen": 1796805438.0616007,
+    "ast_hash": "a67ddffc65719361f2d1ea0c9504ad1f",
+    "semantic_hash": "a67ddffc65719361f2d1ea0c9504ad1f"
+  },
+  "scripts/load-smoke.mjs": {
+    "mtime": 1796805215.496,
+    "seen": 1796805438.0616338,
+    "ast_hash": "86b33813da9f435f8e30ca68e6a9cc01",
+    "semantic_hash": "86b33813da9f435f8e30ca68e6a9cc01"
+  },
+  "scripts/privacy-purge.mjs": {
+    "mtime": 1796805215.511,
+    "seen": 1796805438.0616665,
+    "ast_hash": "46ce354092465fb2e6d0c09c162a899a",
+    "semantic_hash": "46ce354092465fb2e6d0c09c162a899a"
+  },
+  "scripts/rebalance-option-labels.mjs": {
+    "mtime": 1796805215.524,
+    "seen": 1796805438.061699,
+    "ast_hash": "2b5d5d5e590a8d23094efd12dd26e979",
+    "semantic_hash": "2b5d5d5e590a8d23094efd12dd26e979"
+  },
+  "scripts/security-check.mjs": {
+    "mtime": 1796805215.539,
+    "seen": 1796805438.0617316,
+    "ast_hash": "1bbed6c6ee60e5067a2d0ff728798af4",
+    "semantic_hash": "1bbed6c6ee60e5067a2d0ff728798af4"
+  },
+  "scripts/seed-questions.mjs": {
+    "mtime": 1796805215.553,
+    "seen": 1796805438.0617647,
+    "ast_hash": "248e6369517cab13055149ddd269be2f",
+    "semantic_hash": "248e6369517cab13055149ddd269be2f"
+  },
+  "scripts/start-local.sh": {
+    "mtime": 1796805215.569,
+    "seen": 1796805438.061797,
+    "ast_hash": "050db6eb6e21dd2d08098f9a6ef7cf48",
+    "semantic_hash": "050db6eb6e21dd2d08098f9a6ef7cf48"
+  },
+  "skills-lock.json": {
+    "mtime": 1796805215.582,
+    "seen": 1796805438.0618293,
+    "ast_hash": "7c855f4eca855d4d33e670564f5d00d7",
+    "semantic_hash": "7c855f4eca855d4d33e670564f5d00d7",
+    "ast_empty": true
+  },
+  "src/app/(admin)/admin/questions/page.tsx": {
+    "mtime": 1796805215.651,
+    "seen": 1796805438.0618315,
+    "ast_hash": "04ecdee88c4061988648971050f5f28c",
+    "semantic_hash": "04ecdee88c4061988648971050f5f28c"
+  },
+  "src/app/(app)/dashboard/page.tsx": {
+    "mtime": 1796805215.686,
+    "seen": 1796805438.0618875,
+    "ast_hash": "bc40e8da6e62708c17af26b3276b1eb8",
+    "semantic_hash": "bc40e8da6e62708c17af26b3276b1eb8"
+  },
+  "src/app/(app)/me/batting/page.tsx": {
+    "mtime": 1796805215.72,
+    "seen": 1796805438.0619357,
+    "ast_hash": "d11c746de7f8d7055bd792bad558ba8e",
+    "semantic_hash": "d11c746de7f8d7055bd792bad558ba8e"
+  },
+  "src/app/(app)/me/collection/page.tsx": {
+    "mtime": 1796805215.746,
+    "seen": 1796805438.0619874,
+    "ast_hash": "c8bd1439ded9f8236a76ba88c9113cba",
+    "semantic_hash": "c8bd1439ded9f8236a76ba88c9113cba"
+  },
+  "src/app/(app)/modes/page.tsx": {
+    "mtime": 1796805215.774,
+    "seen": 1796805438.0620391,
+    "ast_hash": "3860dc41d88b1f04452f7c254069d839",
+    "semantic_hash": "3860dc41d88b1f04452f7c254069d839"
+  },
+  "src/app/(app)/news/[slug]/page.tsx": {
+    "mtime": 1796805215.808,
+    "seen": 1796805438.062091,
+    "ast_hash": "c0df0e11f31461c0cb7c03dd0dc3721c",
+    "semantic_hash": "c0df0e11f31461c0cb7c03dd0dc3721c"
+  },
+  "src/app/(app)/news/page.tsx": {
+    "mtime": 1796805215.821,
+    "seen": 1796805438.062144,
+    "ast_hash": "1b9f11ccdaa8b0a84e459481f8f4c422",
+    "semantic_hash": "1b9f11ccdaa8b0a84e459481f8f4c422"
+  },
+  "src/app/(app)/onboarding/page.tsx": {
+    "mtime": 1796805215.847,
+    "seen": 1796805438.06219,
+    "ast_hash": "899ed527e502bdba25c16424ccb00df6",
+    "semantic_hash": "899ed527e502bdba25c16424ccb00df6"
+  },
+  "src/app/(app)/rankings/page.tsx": {
+    "mtime": 1796805215.871,
+    "seen": 1796805438.0622382,
+    "ast_hash": "49031ac78f1c7ac75b5ae1a6041ab5eb",
+    "semantic_hash": "49031ac78f1c7ac75b5ae1a6041ab5eb"
+  },
+  "src/app/(app)/settings/page.tsx": {
+    "mtime": 1796805215.893,
+    "seen": 1796805438.0622857,
+    "ast_hash": "7041539e2f6b0c1d6ebcffc0a7fa1a44",
+    "semantic_hash": "7041539e2f6b0c1d6ebcffc0a7fa1a44"
+  },
+  "src/app/(auth)/auth/callback/route.ts": {
+    "mtime": 1796805215.937,
+    "seen": 1796805438.0623498,
+    "ast_hash": "f505f2550eb99e8d447f58e6c9847dcf",
+    "semantic_hash": "f505f2550eb99e8d447f58e6c9847dcf"
+  },
+  "src/app/(auth)/auth/page.tsx": {
+    "mtime": 1796805215.948,
+    "seen": 1796805438.0624053,
+    "ast_hash": "14614b47fab95dc2fdaec7b7624b559f",
+    "semantic_hash": "14614b47fab95dc2fdaec7b7624b559f"
+  },
+  "src/app/(auth)/auth/signout/route.ts": {
+    "mtime": 1796805215.976,
+    "seen": 1796805438.0624506,
+    "ast_hash": "72e6a6e8efd34142e22f81b1ad3c47b0",
+    "semantic_hash": "72e6a6e8efd34142e22f81b1ad3c47b0"
+  },
+  "src/app/(auth)/welcome/age/page.tsx": {
+    "mtime": 1796805216.009,
+    "seen": 1796805438.0625026,
+    "ast_hash": "4d3570c5077d1c34f9ab153615721814",
+    "semantic_hash": "4d3570c5077d1c34f9ab153615721814"
+  },
+  "src/app/(game)/play/[sessionId]/page.tsx": {
+    "mtime": 1796805216.056,
+    "seen": 1796805438.0625556,
+    "ast_hash": "37c75f038b2dbef4508fed16d6ed10b0",
+    "semantic_hash": "37c75f038b2dbef4508fed16d6ed10b0"
+  },
+  "src/app/(game)/play/[sessionId]/result/page.tsx": {
+    "mtime": 1796805216.083,
+    "seen": 1796805438.062609,
+    "ast_hash": "fbb73401c398d28947b31eea2db0a01b",
+    "semantic_hash": "fbb73401c398d28947b31eea2db0a01b"
+  },
+  "src/app/(game)/play/page.tsx": {
+    "mtime": 1796805216.1,
+    "seen": 1796805438.062666,
+    "ast_hash": "e4307324c56cf21044201f8e9ae997a0",
+    "semantic_hash": "e4307324c56cf21044201f8e9ae997a0"
+  },
+  "src/app/(legal)/privacy/page.tsx": {
+    "mtime": 1796805216.133,
+    "seen": 1796805438.0627124,
+    "ast_hash": "c3fb93b24ae34782ff925770ee24f8a1",
+    "semantic_hash": "c3fb93b24ae34782ff925770ee24f8a1"
+  },
+  "src/app/(legal)/terms/page.tsx": {
+    "mtime": 1796805216.158,
+    "seen": 1796805438.062759,
+    "ast_hash": "4d89c7c4f46db2b0884dd0585bbe9091",
+    "semantic_hash": "4d89c7c4f46db2b0884dd0585bbe9091"
+  },
+  "src/app/api/v1/admin/questions/[id]/publish/route.ts": {
+    "mtime": 1796805216.238,
+    "seen": 1796805438.0628042,
+    "ast_hash": "1a5a7dbe2e6b63e65635b57cddce1ab3",
+    "semantic_hash": "1a5a7dbe2e6b63e65635b57cddce1ab3"
+  },
+  "src/app/api/v1/admin/questions/route.ts": {
+    "mtime": 1796805216.251,
+    "seen": 1796805438.0628743,
+    "ast_hash": "61eb89e319bdf38310ade10375fdcfb9",
+    "semantic_hash": "61eb89e319bdf38310ade10375fdcfb9"
+  },
+  "src/app/api/v1/auth/claim-guest/route.ts": {
+    "mtime": 1796805216.287,
+    "seen": 1796805438.0629294,
+    "ast_hash": "fc58dfc8354d29cb97224c303471973a",
+    "semantic_hash": "fc58dfc8354d29cb97224c303471973a"
+  },
+  "src/app/api/v1/me/age/route.ts": {
+    "mtime": 1796805216.324,
+    "seen": 1796805438.0629873,
+    "ast_hash": "a3c0bffa82f0ccca80573549c7085e84",
+    "semantic_hash": "a3c0bffa82f0ccca80573549c7085e84"
+  },
+  "src/app/api/v1/me/batting/route.ts": {
+    "mtime": 1796805216.355,
+    "seen": 1796805438.0630426,
+    "ast_hash": "b1a09c4a3d128f60c894a7ce2ecae6da",
+    "semantic_hash": "b1a09c4a3d128f60c894a7ce2ecae6da"
+  },
+  "src/app/api/v1/me/export/route.ts": {
+    "mtime": 1796805216.378,
+    "seen": 1796805438.0630982,
+    "ast_hash": "1c29811a23590aac278264a1fe874e07",
+    "semantic_hash": "1c29811a23590aac278264a1fe874e07"
+  },
+  "src/app/api/v1/me/route.ts": {
+    "mtime": 1796805216.39,
+    "seen": 1796805438.0631535,
+    "ast_hash": "65f5d4b64101d1910335d0853f1ec58e",
+    "semantic_hash": "65f5d4b64101d1910335d0853f1ec58e"
+  },
+  "src/app/api/v1/play/sessions/[id]/abandon/route.ts": {
+    "mtime": 1796805216.449,
+    "seen": 1796805438.063205,
+    "ast_hash": "c25f23db1a1d4ffb9bb24534f799d419",
+    "semantic_hash": "c25f23db1a1d4ffb9bb24534f799d419"
+  },
+  "src/app/api/v1/play/sessions/[id]/at-bats/route.ts": {
+    "mtime": 1796805216.474,
+    "seen": 1796805438.063273,
+    "ast_hash": "678c83bd9a11515f3068c7da2e0096b2",
+    "semantic_hash": "678c83bd9a11515f3068c7da2e0096b2"
+  },
+  "src/app/api/v1/play/sessions/[id]/box-score/route.ts": {
+    "mtime": 1796805216.501,
+    "seen": 1796805438.0633385,
+    "ast_hash": "e62e08221a7b8d6a6499873bac8e9cfb",
+    "semantic_hash": "e62e08221a7b8d6a6499873bac8e9cfb"
+  },
+  "src/app/api/v1/play/sessions/[id]/route.ts": {
+    "mtime": 1796805216.515,
+    "seen": 1796805438.0634038,
+    "ast_hash": "287a77875fa4bc36a748a8099634a5b1",
+    "semantic_hash": "287a77875fa4bc36a748a8099634a5b1"
+  },
+  "src/app/api/v1/play/sessions/route.ts": {
+    "mtime": 1796805216.529,
+    "seen": 1796805438.0634637,
+    "ast_hash": "9d3406b95accff4f8f804a0913b7b838",
+    "semantic_hash": "9d3406b95accff4f8f804a0913b7b838"
+  },
+  "src/app/api/v1/rankings/players/route.ts": {
+    "mtime": 1796805216.563,
+    "seen": 1796805438.063518,
+    "ast_hash": "f34b8d12158495fea2a9116a2f416a6e",
+    "semantic_hash": "f34b8d12158495fea2a9116a2f416a6e"
+  },
+  "src/app/api/v1/teams/route.ts": {
+    "mtime": 1796805216.59,
+    "seen": 1796805438.063574,
+    "ast_hash": "e5cdcff0c6b4948ec3111bd94a3d987e",
+    "semantic_hash": "e5cdcff0c6b4948ec3111bd94a3d987e"
+  },
+  "src/app/globals.css": {
+    "mtime": 1796805216.606,
+    "seen": 1796805438.0636256,
+    "ast_hash": "347ebd4a31cc0794a4d350eb60780966",
+    "semantic_hash": "347ebd4a31cc0794a4d350eb60780966",
+    "ast_empty": true
+  },
+  "src/app/layout.tsx": {
+    "mtime": 1796805216.622,
+    "seen": 1796805438.063627,
+    "ast_hash": "d145e0f04d357b7dee61835c500a9f42",
+    "semantic_hash": "d145e0f04d357b7dee61835c500a9f42"
+  },
+  "src/app/page.tsx": {
+    "mtime": 1796805216.636,
+    "seen": 1796805438.0636666,
+    "ast_hash": "7dbf0dfe4905a0b6ae59284c1fd79da5",
+    "semantic_hash": "7dbf0dfe4905a0b6ae59284c1fd79da5"
+  },
+  "src/app/robots.ts": {
+    "mtime": 1796805216.65,
+    "seen": 1796805438.0637045,
+    "ast_hash": "47961b26505c60f55c6aa472e5b8c3d2",
+    "semantic_hash": "47961b26505c60f55c6aa472e5b8c3d2"
+  },
+  "src/app/share/[sessionId]/opengraph-image.tsx": {
+    "mtime": 1796805216.69,
+    "seen": 1796805438.0637417,
+    "ast_hash": "70d4f17b049fa1417076f705bdab2f3a",
+    "semantic_hash": "70d4f17b049fa1417076f705bdab2f3a"
+  },
+  "src/app/share/[sessionId]/page.tsx": {
+    "mtime": 1796805216.706,
+    "seen": 1796805438.06379,
+    "ast_hash": "2c08f217f175c0755752f38a4e4d1cf8",
+    "semantic_hash": "2c08f217f175c0755752f38a4e4d1cf8"
+  },
+  "src/components/admin/AdminQuestionsClient.tsx": {
+    "mtime": 1796805216.746,
+    "seen": 1796805438.063836,
+    "ast_hash": "95249f143bac75f322cfbf7baeca43ac",
+    "semantic_hash": "95249f143bac75f322cfbf7baeca43ac"
+  },
+  "src/components/auth/AgeCheckClient.tsx": {
+    "mtime": 1796805216.77,
+    "seen": 1796805438.06388,
+    "ast_hash": "30923ea8f5c8b4bdd7fdf127f51e979b",
+    "semantic_hash": "30923ea8f5c8b4bdd7fdf127f51e979b"
+  },
+  "src/components/auth/AuthForm.tsx": {
+    "mtime": 1796805216.785,
+    "seen": 1796805438.0639222,
+    "ast_hash": "f70d2245b0cf45d2b2767270f73dccdb",
+    "semantic_hash": "f70d2245b0cf45d2b2767270f73dccdb"
+  },
+  "src/components/brand/Mascot.tsx": {
+    "mtime": 1796805216.832,
+    "seen": 1796805438.0639641,
+    "ast_hash": "8a698d3498e320e9f011f0d296eacd52",
+    "semantic_hash": "8a698d3498e320e9f011f0d296eacd52"
+  },
+  "src/components/game/AnswerGrid.tsx": {
+    "mtime": 1796805216.854,
+    "seen": 1796805438.0640066,
+    "ast_hash": "f36f723fef7ee205bce80cfda1039f69",
+    "semantic_hash": "f36f723fef7ee205bce80cfda1039f69"
+  },
+  "src/components/game/AtBatLog.tsx": {
+    "mtime": 1796805216.868,
+    "seen": 1796805438.0640485,
+    "ast_hash": "9a462917377e00d3d48f044334ec5715",
+    "semantic_hash": "9a462917377e00d3d48f044334ec5715"
+  },
+  "src/components/game/BaseDiamond.tsx": {
+    "mtime": 1796805216.88,
+    "seen": 1796805438.0640888,
+    "ast_hash": "48549609a3f0812c990f135f9855d1f9",
+    "semantic_hash": "48549609a3f0812c990f135f9855d1f9"
+  },
+  "src/components/game/Countdown.tsx": {
+    "mtime": 1796805216.894,
+    "seen": 1796805438.0641422,
+    "ast_hash": "11dd6c1343e3d23f20b8171b64c701b0",
+    "semantic_hash": "11dd6c1343e3d23f20b8171b64c701b0"
+  },
+  "src/components/game/PlayClient.tsx": {
+    "mtime": 1796805216.909,
+    "seen": 1796805438.0641863,
+    "ast_hash": "8d817855d0b1de78a5b847543170d779",
+    "semantic_hash": "8d817855d0b1de78a5b847543170d779"
+  },
+  "src/components/game/QuestionCard.tsx": {
+    "mtime": 1796805216.927,
+    "seen": 1796805438.0642273,
+    "ast_hash": "f9d6a7c5c998fe1d6b5485180de00cf6",
+    "semantic_hash": "f9d6a7c5c998fe1d6b5485180de00cf6"
+  },
+  "src/components/game/ScoreBoard.tsx": {
+    "mtime": 1796805216.944,
+    "seen": 1796805438.0642695,
+    "ast_hash": "fbc7f8d7f52a8fd86674f2631746c73a",
+    "semantic_hash": "fbc7f8d7f52a8fd86674f2631746c73a"
+  },
+  "src/components/game/TrialStarter.tsx": {
+    "mtime": 1796805216.957,
+    "seen": 1796805438.0643122,
+    "ast_hash": "f8cfc06b944f5dabe708fe49cc0c9206",
+    "semantic_hash": "f8cfc06b944f5dabe708fe49cc0c9206"
+  },
+  "src/components/game/VerdictOverlay.tsx": {
+    "mtime": 1796805216.977,
+    "seen": 1796805438.064353,
+    "ast_hash": "2ee3b20aa41c597ccd8d79b5c6395122",
+    "semantic_hash": "2ee3b20aa41c597ccd8d79b5c6395122"
+  },
+  "src/components/home/SiteHeader.tsx": {
+    "mtime": 1796805217.002,
+    "seen": 1796805438.064394,
+    "ast_hash": "4ef284e4dc59f91b003ee956b215f7ee",
+    "semantic_hash": "4ef284e4dc59f91b003ee956b215f7ee"
+  },
+  "src/components/legal/LegalPlaceholder.tsx": {
+    "mtime": 1796805217.026,
+    "seen": 1796805438.0644352,
+    "ast_hash": "cb71dd6b6fd8eaadaad693d825ce0c89",
+    "semantic_hash": "cb71dd6b6fd8eaadaad693d825ce0c89"
+  },
+  "src/components/me/AchievementCard.tsx": {
+    "mtime": 1796805217.051,
+    "seen": 1796805438.0644774,
+    "ast_hash": "57fd4512dd90eeb8defad569f2d13140",
+    "semantic_hash": "57fd4512dd90eeb8defad569f2d13140"
+  },
+  "src/components/me/BattingToggle.tsx": {
+    "mtime": 1796805217.064,
+    "seen": 1796805438.064519,
+    "ast_hash": "96869d78d9c371ca9de6b2bc6f2ec015",
+    "semantic_hash": "96869d78d9c371ca9de6b2bc6f2ec015"
+  },
+  "src/components/me/MeTabs.tsx": {
+    "mtime": 1796805217.081,
+    "seen": 1796805438.0645597,
+    "ast_hash": "6c9d4d2045f707124a377cf5b02e4210",
+    "semantic_hash": "6c9d4d2045f707124a377cf5b02e4210"
+  },
+  "src/components/modes/ModeList.tsx": {
+    "mtime": 1796805217.106,
+    "seen": 1796805438.064601,
+    "ast_hash": "b85e3fcb49163e4568c45f9df3ea8513",
+    "semantic_hash": "b85e3fcb49163e4568c45f9df3ea8513"
+  },
+  "src/components/onboarding/OnboardingClient.tsx": {
+    "mtime": 1796805217.13,
+    "seen": 1796805438.0646417,
+    "ast_hash": "6a95f892a002e45f80c08f2afc4d5ab7",
+    "semantic_hash": "6a95f892a002e45f80c08f2afc4d5ab7"
+  },
+  "src/components/result/AtBatLogDetailed.tsx": {
+    "mtime": 1796805217.153,
+    "seen": 1796805438.0646844,
+    "ast_hash": "4e1243dadcf0ad81c9926080e1947fcd",
+    "semantic_hash": "4e1243dadcf0ad81c9926080e1947fcd"
+  },
+  "src/components/result/BoxScore.tsx": {
+    "mtime": 1796805217.167,
+    "seen": 1796805438.0647266,
+    "ast_hash": "5edb8a5b9a2498c9665a229b7f53c6f8",
+    "semantic_hash": "5edb8a5b9a2498c9665a229b7f53c6f8"
+  },
+  "src/components/result/ClaimedBanner.tsx": {
+    "mtime": 1796805217.182,
+    "seen": 1796805438.0647676,
+    "ast_hash": "7ae98c1066e959a466589738bbdc133c",
+    "semantic_hash": "7ae98c1066e959a466589738bbdc133c"
+  },
+  "src/components/result/NewAchievements.tsx": {
+    "mtime": 1796805217.2,
+    "seen": 1796805438.064808,
+    "ast_hash": "86568369152a9b464258193214d606ff",
+    "semantic_hash": "86568369152a9b464258193214d606ff"
+  },
+  "src/components/result/ShareButton.tsx": {
+    "mtime": 1796805217.223,
+    "seen": 1796805438.0648487,
+    "ast_hash": "da2806e878d33a56c08bcb5f77ba9968",
+    "semantic_hash": "da2806e878d33a56c08bcb5f77ba9968"
+  },
+  "src/components/result/SignupGate.tsx": {
+    "mtime": 1796805217.237,
+    "seen": 1796805438.0648918,
+    "ast_hash": "449d8c428398a4d212b7ec1d812197b0",
+    "semantic_hash": "449d8c428398a4d212b7ec1d812197b0"
+  },
+  "src/components/settings/SettingsClient.tsx": {
+    "mtime": 1796805217.262,
+    "seen": 1796805438.0649323,
+    "ast_hash": "9409dc57fa36a40790f9b5ffa723c593",
+    "semantic_hash": "9409dc57fa36a40790f9b5ffa723c593"
+  },
+  "src/components/share/PlayerCard.tsx": {
+    "mtime": 1796805217.301,
+    "seen": 1796805438.0649743,
+    "ast_hash": "b46984ff9259b0d9fd885498945db94f",
+    "semantic_hash": "b46984ff9259b0d9fd885498945db94f"
+  },
+  "src/components/shell/AppShell.tsx": {
+    "mtime": 1796805217.323,
+    "seen": 1796805438.0650163,
+    "ast_hash": "4d7ae718bc23d72ba9cda1d31d53dffe",
+    "semantic_hash": "4d7ae718bc23d72ba9cda1d31d53dffe"
+  },
+  "src/components/shell/InfoPanel.tsx": {
+    "mtime": 1796805217.337,
+    "seen": 1796805438.0650594,
+    "ast_hash": "05e35680bad77e4217450e569e46f968",
+    "semantic_hash": "05e35680bad77e4217450e569e46f968"
+  },
+  "src/components/shell/states/ErrorNotice.tsx": {
+    "mtime": 1796805217.363,
+    "seen": 1796805438.0650997,
+    "ast_hash": "79df1bec425f200260c9ef4a74f82c60",
+    "semantic_hash": "79df1bec425f200260c9ef4a74f82c60"
+  },
+  "src/components/theme/LevelBadge.tsx": {
+    "mtime": 1796805217.386,
+    "seen": 1796805438.065147,
+    "ast_hash": "bf4ff63a704976358980b2300d20c20f",
+    "semantic_hash": "bf4ff63a704976358980b2300d20c20f"
+  },
+  "src/components/theme/StyleMenu.tsx": {
+    "mtime": 1796805217.4,
+    "seen": 1796805438.0651934,
+    "ast_hash": "35b8c5d43e3d9447b31fed082e533b12",
+    "semantic_hash": "35b8c5d43e3d9447b31fed082e533b12"
+  },
+  "src/components/theme/StylePicker.tsx": {
+    "mtime": 1796805217.414,
+    "seen": 1796805438.0652337,
+    "ast_hash": "0ba3317b8157abf71c1145402b028a8d",
+    "semantic_hash": "0ba3317b8157abf71c1145402b028a8d"
+  },
+  "src/components/theme/TeamPicker.tsx": {
+    "mtime": 1796805217.428,
+    "seen": 1796805438.0652738,
+    "ast_hash": "cbe94b5cac5d85aa90a57c1a7cb3b913",
+    "semantic_hash": "cbe94b5cac5d85aa90a57c1a7cb3b913"
+  },
+  "src/components/theme/TeamScope.tsx": {
+    "mtime": 1796805217.456,
+    "seen": 1796805438.0653145,
+    "ast_hash": "66f02f559406c8a241484992c5943843",
+    "semantic_hash": "66f02f559406c8a241484992c5943843"
+  },
+  "src/content/news.ts": {
+    "mtime": 1796805217.481,
+    "seen": 1796805438.0653555,
+    "ast_hash": "68f4c16ad761fa2598b0d4bad8c670d5",
+    "semantic_hash": "68f4c16ad761fa2598b0d4bad8c670d5"
+  },
+  "src/content/privacy.ts": {
+    "mtime": 1796805217.499,
+    "seen": 1796805438.065394,
+    "ast_hash": "71048e9840c61ede8ccebb754d2d159a",
+    "semantic_hash": "71048e9840c61ede8ccebb754d2d159a"
+  },
+  "src/content/terms.ts": {
+    "mtime": 1796805217.513,
+    "seen": 1796805438.0654325,
+    "ast_hash": "6912f0c197f19597d6adcb826b7491a3",
+    "semantic_hash": "6912f0c197f19597d6adcb826b7491a3"
+  },
+  "src/lib/achievements/rules.ts": {
+    "mtime": 1796805217.551,
+    "seen": 1796805438.0654705,
+    "ast_hash": "4bfa4a850e905aca4f92a6f291588279",
+    "semantic_hash": "4bfa4a850e905aca4f92a6f291588279"
+  },
+  "src/lib/api/client.ts": {
+    "mtime": 1796805217.579,
+    "seen": 1796805438.0655136,
+    "ast_hash": "c4de49bbf3eff26afe0eb71561592ab7",
+    "semantic_hash": "c4de49bbf3eff26afe0eb71561592ab7"
+  },
+  "src/lib/api/errors.ts": {
+    "mtime": 1796805217.593,
+    "seen": 1796805438.0655565,
+    "ast_hash": "51dd1ad5fa961dd41baae689cffcb323",
+    "semantic_hash": "51dd1ad5fa961dd41baae689cffcb323"
+  },
+  "src/lib/api/respond.ts": {
+    "mtime": 1796805217.608,
+    "seen": 1796805438.0655985,
+    "ast_hash": "24eb18673ad26868b9744c176c277064",
+    "semantic_hash": "24eb18673ad26868b9744c176c277064"
+  },
+  "src/lib/auth/returnTo.ts": {
+    "mtime": 1796805217.634,
+    "seen": 1796805438.0656397,
+    "ast_hash": "27d7ff80e536f46e32746ecbf5f08051",
+    "semantic_hash": "27d7ff80e536f46e32746ecbf5f08051"
+  },
+  "src/lib/db/queries/questions.ts": {
+    "mtime": 1796805217.67,
+    "seen": 1796805438.065682,
+    "ast_hash": "b931120177df1874b3fceda909f899d4",
+    "semantic_hash": "b931120177df1874b3fceda909f899d4"
+  },
+  "src/lib/db/sql.ts": {
+    "mtime": 1796805217.684,
+    "seen": 1796805438.0657291,
+    "ast_hash": "10ea4b6d45c7cee54220b8d7fb9b6a35",
+    "semantic_hash": "10ea4b6d45c7cee54220b8d7fb9b6a35"
+  },
+  "src/lib/db/types.ts": {
+    "mtime": 1796805217.703,
+    "seen": 1796805438.0657704,
+    "ast_hash": "93bad88b95d8f0ee0ad255ab4c750ae0",
+    "semantic_hash": "93bad88b95d8f0ee0ad255ab4c750ae0"
+  },
+  "src/lib/design/contrast.ts": {
+    "mtime": 1796805217.728,
+    "seen": 1796805438.0658116,
+    "ast_hash": "7284ce606d30fbddd26d24ce4b7f9425",
+    "semantic_hash": "7284ce606d30fbddd26d24ce4b7f9425"
+  },
+  "src/lib/engine/atBat.ts": {
+    "mtime": 1796805217.752,
+    "seen": 1796805438.0658548,
+    "ast_hash": "218d574b43687401046297aeaddd947e",
+    "semantic_hash": "218d574b43687401046297aeaddd947e"
+  },
+  "src/lib/engine/boxScore.ts": {
+    "mtime": 1796805217.77,
+    "seen": 1796805438.0658963,
+    "ast_hash": "07c90b4c4376875f83d958750a87c750",
+    "semantic_hash": "07c90b4c4376875f83d958750a87c750"
+  },
+  "src/lib/engine/index.ts": {
+    "mtime": 1796805217.785,
+    "seen": 1796805438.0659368,
+    "ast_hash": "db72e4a7a36eb0f4c50821c409bd26a1",
+    "semantic_hash": "db72e4a7a36eb0f4c50821c409bd26a1"
+  },
+  "src/lib/engine/runners.ts": {
+    "mtime": 1796805217.8,
+    "seen": 1796805438.0659773,
+    "ast_hash": "c19bd4b037200fe37a32fdac71f76742",
+    "semantic_hash": "c19bd4b037200fe37a32fdac71f76742"
+  },
+  "src/lib/engine/session.ts": {
+    "mtime": 1796805217.814,
+    "seen": 1796805438.0660179,
+    "ast_hash": "0b8e953de9c3b6a1f8b086e5b047cd0a",
+    "semantic_hash": "0b8e953de9c3b6a1f8b086e5b047cd0a"
+  },
+  "src/lib/engine/types.ts": {
+    "mtime": 1796805217.827,
+    "seen": 1796805438.0660613,
+    "ast_hash": "0323e09566469a26ba9e6204554f78fa",
+    "semantic_hash": "0323e09566469a26ba9e6204554f78fa"
+  },
+  "src/lib/fonts/cute.ts": {
+    "mtime": 1796805217.85,
+    "seen": 1796805438.0661018,
+    "ast_hash": "d8e8f3a30da12bd63c159b579689ea39",
+    "semantic_hash": "d8e8f3a30da12bd63c159b579689ea39"
+  },
+  "src/lib/game/labels.ts": {
+    "mtime": 1796805217.872,
+    "seen": 1796805438.0661435,
+    "ast_hash": "161e5a1be6d62963ebaa0488c951943e",
+    "semantic_hash": "161e5a1be6d62963ebaa0488c951943e"
+  },
+  "src/lib/game/nickname.ts": {
+    "mtime": 1796805217.887,
+    "seen": 1796805438.0661855,
+    "ast_hash": "ffe296bb1edd95648c1a0b737eb1791d",
+    "semantic_hash": "ffe296bb1edd95648c1a0b737eb1791d"
+  },
+  "src/lib/guest/token.ts": {
+    "mtime": 1796805217.91,
+    "seen": 1796805438.0662272,
+    "ast_hash": "6b07e16d607d25631d8049f3864099b6",
+    "semantic_hash": "6b07e16d607d25631d8049f3864099b6"
+  },
+  "src/lib/privacy/retention.ts": {
+    "mtime": 1796805217.932,
+    "seen": 1796805438.0662682,
+    "ast_hash": "b5ab790d69e4d4105f666b29266155e1",
+    "semantic_hash": "b5ab790d69e4d4105f666b29266155e1"
+  },
+  "src/lib/schemas/play.ts": {
+    "mtime": 1796805217.957,
+    "seen": 1796805438.066325,
+    "ast_hash": "40fd8d3b6c045897cdd7874d0dfd01f5",
+    "semantic_hash": "40fd8d3b6c045897cdd7874d0dfd01f5"
+  },
+  "src/lib/seo/indexing.ts": {
+    "mtime": 1796805217.98,
+    "seen": 1796805438.066367,
+    "ast_hash": "b206afd36421c65222a674c6892e938b",
+    "semantic_hash": "b206afd36421c65222a674c6892e938b"
+  },
+  "src/lib/supabase/admin.ts": {
+    "mtime": 1796805218.004,
+    "seen": 1796805438.0664096,
+    "ast_hash": "0b7c3137c929d510352abb11be724da4",
+    "semantic_hash": "0b7c3137c929d510352abb11be724da4"
+  },
+  "src/lib/supabase/client.ts": {
+    "mtime": 1796805218.02,
+    "seen": 1796805438.066452,
+    "ast_hash": "367402cb84c5850febbd6ec5494d9974",
+    "semantic_hash": "367402cb84c5850febbd6ec5494d9974"
+  },
+  "src/lib/supabase/server.ts": {
+    "mtime": 1796805218.036,
+    "seen": 1796805438.0664923,
+    "ast_hash": "21c92ede14009f48b9013e0f94f0db2a",
+    "semantic_hash": "21c92ede14009f48b9013e0f94f0db2a"
+  },
+  "src/lib/theme/base.ts": {
+    "mtime": 1796805218.059,
+    "seen": 1796805438.0665326,
+    "ast_hash": "449cca8f494de43533a8238df0b6841e",
+    "semantic_hash": "449cca8f494de43533a8238df0b6841e"
+  },
+  "src/lib/theme/color.ts": {
+    "mtime": 1796805218.074,
+    "seen": 1796805438.0665734,
+    "ast_hash": "398ba76fec6aa3bc8cbf56aca6b65918",
+    "semantic_hash": "398ba76fec6aa3bc8cbf56aca6b65918"
+  },
+  "src/lib/theme/derive.ts": {
+    "mtime": 1796805218.088,
+    "seen": 1796805438.0666137,
+    "ast_hash": "1f2e16088eab88248deb2bd5b46b0410",
+    "semantic_hash": "1f2e16088eab88248deb2bd5b46b0410"
+  },
+  "src/lib/theme/documentTeam.ts": {
+    "mtime": 1796805218.102,
+    "seen": 1796805438.0666547,
+    "ast_hash": "0d0986dbabd26620a1c733bf555c49ab",
+    "semantic_hash": "0d0986dbabd26620a1c733bf555c49ab"
+  },
+  "src/lib/theme/material.ts": {
+    "mtime": 1796805218.117,
+    "seen": 1796805438.0666966,
+    "ast_hash": "ab9c3065c405b30f0c28b263d05c8287",
+    "semantic_hash": "ab9c3065c405b30f0c28b263d05c8287"
+  },
+  "src/lib/theme/style.ts": {
+    "mtime": 1796805218.13,
+    "seen": 1796805438.0667372,
+    "ast_hash": "c1d74bf48512052f9e9d143c02315914",
+    "semantic_hash": "c1d74bf48512052f9e9d143c02315914"
+  },
+  "src/lib/theme/teams.ts": {
+    "mtime": 1796805218.146,
+    "seen": 1796805438.0667787,
+    "ast_hash": "a8115577eee28a104f03f6c109a4f91c",
+    "semantic_hash": "a8115577eee28a104f03f6c109a4f91c"
+  },
+  "src/lib/theme/themeSwitch.ts": {
+    "mtime": 1796805218.161,
+    "seen": 1796805438.0668192,
+    "ast_hash": "7dadb31c4431cd183ccd0da355d84add",
+    "semantic_hash": "7dadb31c4431cd183ccd0da355d84add"
+  },
+  "src/lib/theme/tiers.ts": {
+    "mtime": 1796805218.18,
+    "seen": 1796805438.0668604,
+    "ast_hash": "910caec6e04d3f2e43fc5cc8779e6529",
+    "semantic_hash": "910caec6e04d3f2e43fc5cc8779e6529"
+  },
+  "src/proxy.ts": {
+    "mtime": 1796805218.191,
+    "seen": 1796805438.0669014,
+    "ast_hash": "c838ff041e6e2e6378b8e15548660cab",
+    "semantic_hash": "c838ff041e6e2e6378b8e15548660cab"
+  },
+  "src/server/admin/questions.ts": {
+    "mtime": 1796805218.23,
+    "seen": 1796805438.0669355,
+    "ast_hash": "22deb4e22dca9727e3b357e7d42d5c4e",
+    "semantic_hash": "22deb4e22dca9727e3b357e7d42d5c4e"
+  },
+  "src/server/auth/claimGuest.ts": {
+    "mtime": 1796805218.257,
+    "seen": 1796805438.066979,
+    "ast_hash": "3b3e198d2a62b615685301e688fecbff",
+    "semantic_hash": "3b3e198d2a62b615685301e688fecbff"
+  },
+  "src/server/auth/resolveOwner.ts": {
+    "mtime": 1796805218.27,
+    "seen": 1796805438.0670218,
+    "ast_hash": "70b72b8bf0997e801965a7f304f5bbfb",
+    "semantic_hash": "70b72b8bf0997e801965a7f304f5bbfb"
+  },
+  "src/server/me/account.ts": {
+    "mtime": 1796805218.294,
+    "seen": 1796805438.0670638,
+    "ast_hash": "4f80f16d830881bf6af8f699d13056c4",
+    "semantic_hash": "4f80f16d830881bf6af8f699d13056c4"
+  },
+  "src/server/me/achievements.ts": {
+    "mtime": 1796805218.31,
+    "seen": 1796805438.0671055,
+    "ast_hash": "f78aa13ee0f1d2f4b3842aae287ded26",
+    "semantic_hash": "f78aa13ee0f1d2f4b3842aae287ded26"
+  },
+  "src/server/me/age.ts": {
+    "mtime": 1796805218.323,
+    "seen": 1796805438.0671468,
+    "ast_hash": "1fd5409918f731ddc8ad96d6b6119819",
+    "semantic_hash": "1fd5409918f731ddc8ad96d6b6119819"
+  },
+  "src/server/me/dashboard.ts": {
+    "mtime": 1796805218.337,
+    "seen": 1796805438.0671883,
+    "ast_hash": "f48c2616af116af759d38ae48661f6e8",
+    "semantic_hash": "f48c2616af116af759d38ae48661f6e8"
+  },
+  "src/server/me/profile.ts": {
+    "mtime": 1796805218.353,
+    "seen": 1796805438.06723,
+    "ast_hash": "ec8275500c9d7df9ea186ed2bf416df1",
+    "semantic_hash": "ec8275500c9d7df9ea186ed2bf416df1"
+  },
+  "src/server/play/atBatRow.ts": {
+    "mtime": 1796805218.38,
+    "seen": 1796805438.06727,
+    "ast_hash": "797a037407755b5a23abd32d85b3e5da",
+    "semantic_hash": "797a037407755b5a23abd32d85b3e5da"
+  },
+  "src/server/play/finishSession.ts": {
+    "mtime": 1796805218.394,
+    "seen": 1796805438.0673118,
+    "ast_hash": "70ccc809a69a616bf4b6206bfc5a7975",
+    "semantic_hash": "70ccc809a69a616bf4b6206bfc5a7975"
+  },
+  "src/server/play/getState.ts": {
+    "mtime": 1796805218.408,
+    "seen": 1796805438.0673532,
+    "ast_hash": "2d0b5b9275a463080a099c8d45f09838",
+    "semantic_hash": "2d0b5b9275a463080a099c8d45f09838"
+  },
+  "src/server/play/owner.ts": {
+    "mtime": 1796805218.421,
+    "seen": 1796805438.067395,
+    "ast_hash": "770eb6efdabba25fdbd04ed766e4eda0",
+    "semantic_hash": "770eb6efdabba25fdbd04ed766e4eda0"
+  },
+  "src/server/play/resume.ts": {
+    "mtime": 1796805218.436,
+    "seen": 1796805438.0674355,
+    "ast_hash": "93aecf7ffd4bcb16a43195ca204a0f52",
+    "semantic_hash": "93aecf7ffd4bcb16a43195ca204a0f52"
+  },
+  "src/server/play/sessionRow.ts": {
+    "mtime": 1796805218.45,
+    "seen": 1796805438.0674772,
+    "ast_hash": "a1f2acf128e12c5f063ed565648c1f04",
+    "semantic_hash": "a1f2acf128e12c5f063ed565648c1f04"
+  },
+  "src/server/play/startSession.ts": {
+    "mtime": 1796805218.466,
+    "seen": 1796805438.0675182,
+    "ast_hash": "4aaad9ccac982a1ef067b37cd6ac940b",
+    "semantic_hash": "4aaad9ccac982a1ef067b37cd6ac940b"
+  },
+  "src/server/play/submitAtBat.ts": {
+    "mtime": 1796805218.481,
+    "seen": 1796805438.0675595,
+    "ast_hash": "d5a6696c022a42fde1e4ce24f6d10164",
+    "semantic_hash": "d5a6696c022a42fde1e4ce24f6d10164"
+  },
+  "src/server/privacy/purge.ts": {
+    "mtime": 1796805218.506,
+    "seen": 1796805438.0676014,
+    "ast_hash": "b4831c6c4bebc2da98a1fafc05fb66cd",
+    "semantic_hash": "b4831c6c4bebc2da98a1fafc05fb66cd"
+  },
+  "src/server/security/rateLimit.ts": {
+    "mtime": 1796805218.53,
+    "seen": 1796805438.0676436,
+    "ast_hash": "5c00974d589deb96f54429a9de8405a8",
+    "semantic_hash": "5c00974d589deb96f54429a9de8405a8"
+  },
+  "src/server/security/subject.ts": {
+    "mtime": 1796805218.544,
+    "seen": 1796805438.0676866,
+    "ast_hash": "cb03feecf1a0aeedc59c44df139a769f",
+    "semantic_hash": "cb03feecf1a0aeedc59c44df139a769f"
+  },
+  "src/server/share/shareCard.ts": {
+    "mtime": 1796805218.569,
+    "seen": 1796805438.0677297,
+    "ast_hash": "853322dc3cdc894767b2ae2cec54c505",
+    "semantic_hash": "853322dc3cdc894767b2ae2cec54c505"
+  },
+  "src/server/stats/batting.ts": {
+    "mtime": 1796805218.594,
+    "seen": 1796805438.067772,
+    "ast_hash": "fa9e9a8f851fc817d751c2bd8e041c08",
+    "semantic_hash": "fa9e9a8f851fc817d751c2bd8e041c08"
+  },
+  "src/server/stats/rankings.ts": {
+    "mtime": 1796805218.609,
+    "seen": 1796805438.0678144,
+    "ast_hash": "17e7eba067981e54264489780fd62cbf",
+    "semantic_hash": "17e7eba067981e54264489780fd62cbf"
+  },
+  "src/server/theme/context.ts": {
+    "mtime": 1796805218.635,
+    "seen": 1796805438.0678556,
+    "ast_hash": "57bab1463e40f0474406ce37514d96fc",
+    "semantic_hash": "57bab1463e40f0474406ce37514d96fc"
+  },
+  "src/server/theme/style.ts": {
+    "mtime": 1796805218.651,
+    "seen": 1796805438.0678985,
+    "ast_hash": "0b36474c112d7459910fd91270be57f4",
+    "semantic_hash": "0b36474c112d7459910fd91270be57f4"
+  },
+  "src/server/xp/grant.ts": {
+    "mtime": 1796805218.676,
+    "seen": 1796805438.0679398,
+    "ast_hash": "683c426d608add46c74f2bbb440df33a",
+    "semantic_hash": "683c426d608add46c74f2bbb440df33a"
+  },
+  "src/types/api.ts": {
+    "mtime": 1796805218.7,
+    "seen": 1796805438.0679832,
+    "ast_hash": "d52cdf4a4610c849d1069e5eaa4ea817",
+    "semantic_hash": "d52cdf4a4610c849d1069e5eaa4ea817"
+  },
+  "supabase/migrations/0001_init_reference.sql": {
+    "mtime": 1796805218.753,
+    "seen": 1796805438.0680223,
+    "ast_hash": "74e24c68af50d346e208f210301e902a",
+    "semantic_hash": "74e24c68af50d346e208f210301e902a"
+  },
+  "supabase/migrations/0002_questions.sql": {
+    "mtime": 1796805218.767,
+    "seen": 1796805438.068062,
+    "ast_hash": "929d7f5fe8680f626368b73868e01533",
+    "semantic_hash": "929d7f5fe8680f626368b73868e01533"
+  },
+  "supabase/migrations/0003_profiles.sql": {
+    "mtime": 1796805218.783,
+    "seen": 1796805438.0680995,
+    "ast_hash": "ac6139a8ce23a31e556cf8007c79a91c",
+    "semantic_hash": "ac6139a8ce23a31e556cf8007c79a91c"
+  },
+  "supabase/migrations/0004_guest_sessions.sql": {
+    "mtime": 1796805218.797,
+    "seen": 1796805438.0681367,
+    "ast_hash": "a37aa040e1cedd28460809482b05dc5b",
+    "semantic_hash": "a37aa040e1cedd28460809482b05dc5b"
+  },
+  "supabase/migrations/0005_play_engine.sql": {
+    "mtime": 1796805218.811,
+    "seen": 1796805438.0681741,
+    "ast_hash": "472ddde4ef89d6011c46526c06f5d9c9",
+    "semantic_hash": "472ddde4ef89d6011c46526c06f5d9c9"
+  },
+  "supabase/migrations/0006_seasons_batting_stats.sql": {
+    "mtime": 1796805218.826,
+    "seen": 1796805438.068212,
+    "ast_hash": "c556ed6055fe555f38352228db3d8582",
+    "semantic_hash": "c556ed6055fe555f38352228db3d8582"
+  },
+  "supabase/migrations/0007_xp_leaderboard.sql": {
+    "mtime": 1796805218.841,
+    "seen": 1796805438.068249,
+    "ast_hash": "5006ed2150f1adf6307c20d1d29a799a",
+    "semantic_hash": "5006ed2150f1adf6307c20d1d29a799a"
+  },
+  "supabase/migrations/0008_zone_cells.sql": {
+    "mtime": 1796805218.855,
+    "seen": 1796805438.068286,
+    "ast_hash": "69ca921e32356283fbf19066655b41e1",
+    "semantic_hash": "69ca921e32356283fbf19066655b41e1"
+  },
+  "supabase/migrations/0009_rls_policies.sql": {
+    "mtime": 1796805218.871,
+    "seen": 1796805438.0683227,
+    "ast_hash": "f5490e182b7befe937a2adb54dd093d0",
+    "semantic_hash": "f5490e182b7befe937a2adb54dd093d0"
+  },
+  "supabase/migrations/0010_grants_indexes.sql": {
+    "mtime": 1796805218.886,
+    "seen": 1796805438.0683594,
+    "ast_hash": "c7bd595e2ff37c270a9adc7ebe568e9a",
+    "semantic_hash": "c7bd595e2ff37c270a9adc7ebe568e9a"
+  },
+  "supabase/migrations/0011_admin_and_rankings.sql": {
+    "mtime": 1796805218.901,
+    "seen": 1796805438.068396,
+    "ast_hash": "8d0af16d868c01bb6cd5b86e9d302f97",
+    "semantic_hash": "8d0af16d868c01bb6cd5b86e9d302f97"
+  },
+  "supabase/migrations/0012_guest_claim_constraint.sql": {
+    "mtime": 1796805218.915,
+    "seen": 1796805438.068433,
+    "ast_hash": "0f36b7eeb54423cccc893f7d6da1f126",
+    "semantic_hash": "0f36b7eeb54423cccc893f7d6da1f126"
+  },
+  "supabase/migrations/0013_question_stem_unique.sql": {
+    "mtime": 1796805218.929,
+    "seen": 1796805438.0684717,
+    "ast_hash": "ddbb122d7cc8c67c4ccf0d2eca67c4ed",
+    "semantic_hash": "ddbb122d7cc8c67c4ccf0d2eca67c4ed"
+  },
+  "supabase/migrations/0014_option_label_rebalance.sql": {
+    "mtime": 1796805218.944,
+    "seen": 1796805438.0685084,
+    "ast_hash": "e6cfd72fb48acd38ff76df5183d4a86c",
+    "semantic_hash": "e6cfd72fb48acd38ff76df5183d4a86c"
+  },
+  "supabase/migrations/0015_rate_limits.sql": {
+    "mtime": 1796805218.964,
+    "seen": 1796805438.0685456,
+    "ast_hash": "66da1636a24ea7cad50bacc294a01840",
+    "semantic_hash": "66da1636a24ea7cad50bacc294a01840"
+  },
+  "supabase/migrations/0016_privacy_purge.sql": {
+    "mtime": 1796805218.978,
+    "seen": 1796805438.0685833,
+    "ast_hash": "4af8270a13e1625796973ef4e89af0e4",
+    "semantic_hash": "4af8270a13e1625796973ef4e89af0e4"
+  },
+  "supabase/migrations/0017_age_confirmation_and_maintenance.sql": {
+    "mtime": 1796805218.991,
+    "seen": 1796805438.0686204,
+    "ast_hash": "d2332bf5bf63377e6f83d72298f50e90",
+    "semantic_hash": "d2332bf5bf63377e6f83d72298f50e90"
+  },
+  "supabase/seed.sql": {
+    "mtime": 1796805219.003,
+    "seen": 1796805438.0686605,
+    "ast_hash": "ca3bc3ad54c209f55c3387725405b3af",
+    "semantic_hash": "ca3bc3ad54c209f55c3387725405b3af"
+  },
+  "tests/e2e/a11y.spec.ts": {
+    "mtime": 1796805219.035,
+    "seen": 1796805438.0686932,
+    "ast_hash": "bb12dd68cb1e1efa57a05ef52c1541cd",
+    "semantic_hash": "bb12dd68cb1e1efa57a05ef52c1541cd"
+  },
+  "tests/e2e/firstInning.spec.ts": {
+    "mtime": 1796805219.049,
+    "seen": 1796805438.0687327,
+    "ast_hash": "2c3e1abe782d15a9679eb00b83ac6414",
+    "semantic_hash": "2c3e1abe782d15a9679eb00b83ac6414"
+  },
+  "tests/e2e/helpers/env.ts": {
+    "mtime": 1796805219.074,
+    "seen": 1796805438.0687711,
+    "ast_hash": "d8f4168aaccd18711db07c7f9468477e",
+    "semantic_hash": "d8f4168aaccd18711db07c7f9468477e"
+  },
+  "tests/e2e/helpers/member.ts": {
+    "mtime": 1796805219.087,
+    "seen": 1796805438.0688148,
+    "ast_hash": "5402c21305f35f34e0670c50682df9fc",
+    "semantic_hash": "5402c21305f35f34e0670c50682df9fc"
+  },
+  "tests/e2e/keyboard.spec.ts": {
+    "mtime": 1796805219.1,
+    "seen": 1796805438.0688565,
+    "ast_hash": "9942dfca7342d98e81ec83263e18d45f",
+    "semantic_hash": "9942dfca7342d98e81ec83263e18d45f"
+  },
+  "tests/e2e/member.spec.ts": {
+    "mtime": 1796805219.114,
+    "seen": 1796805438.0688965,
+    "ast_hash": "6fc5d4d84cba5575740abdd240902c6b",
+    "semantic_hash": "6fc5d4d84cba5575740abdd240902c6b"
+  },
+  "tests/e2e/playerCard.spec.ts": {
+    "mtime": 1796805219.129,
+    "seen": 1796805438.068934,
+    "ast_hash": "5f8ec7e2f13c52529d766f2cfa4571df",
+    "semantic_hash": "5f8ec7e2f13c52529d766f2cfa4571df"
+  },
+  "tests/e2e/public.spec.ts": {
+    "mtime": 1796805219.143,
+    "seen": 1796805438.068971,
+    "ast_hash": "1797c1f9abc143a2046e8e30a3983972",
+    "semantic_hash": "1797c1f9abc143a2046e8e30a3983972"
+  },
+  "tests/e2e/signupGate.spec.ts": {
+    "mtime": 1796805219.157,
+    "seen": 1796805438.0690084,
+    "ast_hash": "afcbeb458b738b452c176cc720071241",
+    "semantic_hash": "afcbeb458b738b452c176cc720071241"
+  },
+  "tests/e2e/styleMenu.spec.ts": {
+    "mtime": 1796805219.172,
+    "seen": 1796805438.0690453,
+    "ast_hash": "d311a5c7ad7d18aab6c9f99ba465f8b7",
+    "semantic_hash": "d311a5c7ad7d18aab6c9f99ba465f8b7"
+  },
+  "tests/integration/account.test.ts": {
+    "mtime": 1796805219.195,
+    "seen": 1796805438.0690823,
+    "ast_hash": "92f13368fbd00c3210e8892b3bd62daf",
+    "semantic_hash": "92f13368fbd00c3210e8892b3bd62daf"
+  },
+  "tests/integration/achievements.test.ts": {
+    "mtime": 1796805219.209,
+    "seen": 1796805438.0691204,
+    "ast_hash": "eddd047375ce9223bd9df79ddc9a9be3",
+    "semantic_hash": "eddd047375ce9223bd9df79ddc9a9be3"
+  },
+  "tests/integration/ageConfirmation.test.ts": {
+    "mtime": 1796805219.224,
+    "seen": 1796805438.069159,
+    "ast_hash": "55cc6de190ba2cc1660c59ddede9e393",
+    "semantic_hash": "55cc6de190ba2cc1660c59ddede9e393"
+  },
+  "tests/integration/atBatSubmit.test.ts": {
+    "mtime": 1796805219.24,
+    "seen": 1796805438.0691955,
+    "ast_hash": "507b654b66e20567db666c98cb7121da",
+    "semantic_hash": "507b654b66e20567db666c98cb7121da"
+  },
+  "tests/integration/claimGuest.test.ts": {
+    "mtime": 1796805219.254,
+    "seen": 1796805438.0692334,
+    "ast_hash": "954475cd5edd7bf4769dc5b0e2ef2e94",
+    "semantic_hash": "954475cd5edd7bf4769dc5b0e2ef2e94"
+  },
+  "tests/integration/difficultyMix.test.ts": {
+    "mtime": 1796805219.269,
+    "seen": 1796805438.0692701,
+    "ast_hash": "1255bd37c727399674aa1ecd6af0caec",
+    "semantic_hash": "1255bd37c727399674aa1ecd6af0caec"
+  },
+  "tests/integration/guestTrial.test.ts": {
+    "mtime": 1796805219.285,
+    "seen": 1796805438.0693069,
+    "ast_hash": "065856140551fa8594eaea0f2ebb1fa2",
+    "semantic_hash": "065856140551fa8594eaea0f2ebb1fa2"
+  },
+  "tests/integration/helpers/fixtures.ts": {
+    "mtime": 1796805219.312,
+    "seen": 1796805438.0693433,
+    "ast_hash": "913aacf3cfb17ef0d84cafec56190926",
+    "semantic_hash": "913aacf3cfb17ef0d84cafec56190926"
+  },
+  "tests/integration/playStart.test.ts": {
+    "mtime": 1796805219.328,
+    "seen": 1796805438.0693862,
+    "ast_hash": "4b2af8b59426b2180de27941bb34b1f5",
+    "semantic_hash": "4b2af8b59426b2180de27941bb34b1f5"
+  },
+  "tests/integration/privacyPurge.test.ts": {
+    "mtime": 1796805219.342,
+    "seen": 1796805438.0694234,
+    "ast_hash": "4743e8e6d5db00f17f381fb237dd13ea",
+    "semantic_hash": "4743e8e6d5db00f17f381fb237dd13ea"
+  },
+  "tests/integration/purgeSafetyNet.test.ts": {
+    "mtime": 1796805219.358,
+    "seen": 1796805438.0694604,
+    "ast_hash": "28095409335c62bc096c9e8b432b57e9",
+    "semantic_hash": "28095409335c62bc096c9e8b432b57e9"
+  },
+  "tests/integration/questionBank.test.ts": {
+    "mtime": 1796805219.371,
+    "seen": 1796805438.0694976,
+    "ast_hash": "f1ae69904126a124981afbe1136d86f6",
+    "semantic_hash": "f1ae69904126a124981afbe1136d86f6"
+  },
+  "tests/integration/questionExposure.test.ts": {
+    "mtime": 1796805219.386,
+    "seen": 1796805438.0695355,
+    "ast_hash": "e3161a65eb4128a7f3c57b95698c790c",
+    "semantic_hash": "e3161a65eb4128a7f3c57b95698c790c"
+  },
+  "tests/integration/rateLimit.test.ts": {
+    "mtime": 1796805219.398,
+    "seen": 1796805438.069573,
+    "ast_hash": "4c9dcb43e351f587488aa1aab3e8c044",
+    "semantic_hash": "4c9dcb43e351f587488aa1aab3e8c044"
+  },
+  "tests/integration/xpGrant.test.ts": {
+    "mtime": 1796805219.411,
+    "seen": 1796805438.0696092,
+    "ast_hash": "b05c15d56f98fb86365af3ca195a9ab6",
+    "semantic_hash": "b05c15d56f98fb86365af3ca195a9ab6"
+  },
+  "tests/support/loadLocalEnv.ts": {
+    "mtime": 1796805219.433,
+    "seen": 1796805438.069646,
+    "ast_hash": "df9477fab008bb346311869d64e0372e",
+    "semantic_hash": "df9477fab008bb346311869d64e0372e"
+  },
+  "tests/unit/achievements/newAchievements.test.ts": {
+    "mtime": 1796805219.469,
+    "seen": 1796805438.0696845,
+    "ast_hash": "2fe2c56024bb838bfbe5ce5eade3c013",
+    "semantic_hash": "2fe2c56024bb838bfbe5ce5eade3c013"
+  },
+  "tests/unit/achievements/rules.test.ts": {
+    "mtime": 1796805219.481,
+    "seen": 1796805438.069729,
+    "ast_hash": "55854307f319522270d05231411115d9",
+    "semantic_hash": "55854307f319522270d05231411115d9"
+  },
+  "tests/unit/auth/returnTo.test.ts": {
+    "mtime": 1796805219.507,
+    "seen": 1796805438.0697708,
+    "ast_hash": "e7e2ece3ca3bb6b1f22705fe5dfc79a8",
+    "semantic_hash": "e7e2ece3ca3bb6b1f22705fe5dfc79a8"
+  },
+  "tests/unit/content/labelPermutation.test.ts": {
+    "mtime": 1796805219.538,
+    "seen": 1796805438.0698137,
+    "ast_hash": "17b933431208a24d7ec42bb0c90a2ec1",
+    "semantic_hash": "17b933431208a24d7ec42bb0c90a2ec1"
+  },
+  "tests/unit/content/news.test.ts": {
+    "mtime": 1796805219.552,
+    "seen": 1796805438.0698578,
+    "ast_hash": "bc5e6f61a8e8903d2bb8c05ab753b82a",
+    "semantic_hash": "bc5e6f61a8e8903d2bb8c05ab753b82a"
+  },
+  "tests/unit/content/privacy.test.ts": {
+    "mtime": 1796805219.567,
+    "seen": 1796805438.0698993,
+    "ast_hash": "56dc72ad45ebf06f1e2cb9eeb65db680",
+    "semantic_hash": "56dc72ad45ebf06f1e2cb9eeb65db680"
+  },
+  "tests/unit/design/contrast.test.ts": {
+    "mtime": 1796805219.594,
+    "seen": 1796805438.0699415,
+    "ast_hash": "185b7fbd62c6be0dca0fa6b919e8f44a",
+    "semantic_hash": "185b7fbd62c6be0dca0fa6b919e8f44a"
+  },
+  "tests/unit/engine/atBat.test.ts": {
+    "mtime": 1796805219.62,
+    "seen": 1796805438.0699837,
+    "ast_hash": "054e05ed51a8a957dcf7bd02c5017762",
+    "semantic_hash": "054e05ed51a8a957dcf7bd02c5017762"
+  },
+  "tests/unit/engine/boxScore.test.ts": {
+    "mtime": 1796805219.634,
+    "seen": 1796805438.0700257,
+    "ast_hash": "f08e738105cb6f6536c0b822f706ac42",
+    "semantic_hash": "f08e738105cb6f6536c0b822f706ac42"
+  },
+  "tests/unit/engine/runners.test.ts": {
+    "mtime": 1796805219.649,
+    "seen": 1796805438.070068,
+    "ast_hash": "dff2db671055680a6fff2be8491918aa",
+    "semantic_hash": "dff2db671055680a6fff2be8491918aa"
+  },
+  "tests/unit/engine/session.test.ts": {
+    "mtime": 1796805219.669,
+    "seen": 1796805438.0701098,
+    "ast_hash": "5773ba7c023938502398bd542a2ee65e",
+    "semantic_hash": "5773ba7c023938502398bd542a2ee65e"
+  },
+  "tests/unit/game/labels.test.ts": {
+    "mtime": 1796805219.693,
+    "seen": 1796805438.0701509,
+    "ast_hash": "b4bf147c78f3341cd0e220103f6488d2",
+    "semantic_hash": "b4bf147c78f3341cd0e220103f6488d2"
+  },
+  "tests/unit/game/level.test.ts": {
+    "mtime": 1796805219.707,
+    "seen": 1796805438.0701926,
+    "ast_hash": "a88fa349e9102af587b5abfd8ff4cb55",
+    "semantic_hash": "a88fa349e9102af587b5abfd8ff4cb55"
+  },
+  "tests/unit/game/nickname.test.ts": {
+    "mtime": 1796805219.721,
+    "seen": 1796805438.070234,
+    "ast_hash": "792e8b5c67dc41bb4e95e8b837c10106",
+    "semantic_hash": "792e8b5c67dc41bb4e95e8b837c10106"
+  },
+  "tests/unit/play/plannedDifficulty.test.ts": {
+    "mtime": 1796805219.746,
+    "seen": 1796805438.0702758,
+    "ast_hash": "fbe47931c42cc32736541d0d5f41b197",
+    "semantic_hash": "fbe47931c42cc32736541d0d5f41b197"
+  },
+  "tests/unit/security/clientAddress.test.ts": {
+    "mtime": 1796805219.78,
+    "seen": 1796805438.0703304,
+    "ast_hash": "6d319e178161e7d093d3a94754d385cd",
+    "semantic_hash": "6d319e178161e7d093d3a94754d385cd"
+  },
+  "tests/unit/seo/robots.test.ts": {
+    "mtime": 1796805219.807,
+    "seen": 1796805438.0703735,
+    "ast_hash": "2797b252849980970231dec4554f3e22",
+    "semantic_hash": "2797b252849980970231dec4554f3e22"
+  },
+  "tests/unit/share/opengraphImage.test.ts": {
+    "mtime": 1796805219.831,
+    "seen": 1796805438.0704603,
+    "ast_hash": "d25f5829e828227de0806463e55c2c14",
+    "semantic_hash": "d25f5829e828227de0806463e55c2c14"
+  },
+  "tests/unit/share/playerCard.test.ts": {
+    "mtime": 1796805219.846,
+    "seen": 1796805438.0705032,
+    "ast_hash": "4ff8618f9d1087159c4215187b5da329",
+    "semantic_hash": "4ff8618f9d1087159c4215187b5da329"
+  },
+  "tests/unit/theme/color.test.ts": {
+    "mtime": 1796805219.876,
+    "seen": 1796805438.0705447,
+    "ast_hash": "54dd9a507e12f4fd119f46025dbc04ce",
+    "semantic_hash": "54dd9a507e12f4fd119f46025dbc04ce"
+  },
+  "tests/unit/theme/context.test.ts": {
+    "mtime": 1796805219.89,
+    "seen": 1796805438.0705867,
+    "ast_hash": "0ac56b748a8e74ff350b687c10d6a779",
+    "semantic_hash": "0ac56b748a8e74ff350b687c10d6a779"
+  },
+  "tests/unit/theme/palette.test.ts": {
+    "mtime": 1796805219.906,
+    "seen": 1796805438.0706282,
+    "ast_hash": "837d3c5bbb0c35263424a64ae7ab7da7",
+    "semantic_hash": "837d3c5bbb0c35263424a64ae7ab7da7"
+  },
+  "tests/unit/theme/stylePreference.test.ts": {
+    "mtime": 1796805219.923,
+    "seen": 1796805438.0706694,
+    "ast_hash": "6f383f59b7cd0b9db52f1ebf95c8da7b",
+    "semantic_hash": "6f383f59b7cd0b9db52f1ebf95c8da7b"
+  },
+  "tests/unit/theme/styles.test.ts": {
+    "mtime": 1796805219.938,
+    "seen": 1796805438.070711,
+    "ast_hash": "0ead2fef6d7082ef3e115a7a96039ee8",
+    "semantic_hash": "0ead2fef6d7082ef3e115a7a96039ee8"
+  },
+  "tsconfig.json": {
+    "mtime": 1796805219.951,
+    "seen": 1796805438.070752,
+    "ast_hash": "a689d726dd68cf83d0a6508b0fc55411",
+    "semantic_hash": "a689d726dd68cf83d0a6508b0fc55411"
+  },
+  "vercel.json": {
+    "mtime": 1796805219.965,
+    "seen": 1796805438.070781,
+    "ast_hash": "1630eb889d11fdadc0b969338467c12c",
+    "semantic_hash": "1630eb889d11fdadc0b969338467c12c"
+  },
+  "vitest.config.mts": {
+    "mtime": 1796805219.977,
+    "seen": 1796805438.0708098,
+    "ast_hash": "35abe3d28b7d655e5a5eb377e0d73697",
+    "semantic_hash": "35abe3d28b7d655e5a5eb377e0d73697"
+  },
+  "firebase-app/package-lock.json": {
+    "mtime": 1796805209.207,
+    "seen": 1796805438.0708385,
+    "ast_hash": "4ca0b1086f5410f4f5ea58b7e530fa26",
+    "semantic_hash": "4ca0b1086f5410f4f5ea58b7e530fa26"
+  },
+  "package-lock.json": {
+    "mtime": 1796805215.359,
+    "seen": 1796805438.0709846,
+    "ast_hash": "566c53d2cd46f91e3670d45a7deb9b9d",
+    "semantic_hash": "566c53d2cd46f91e3670d45a7deb9b9d"
+  }
+}
