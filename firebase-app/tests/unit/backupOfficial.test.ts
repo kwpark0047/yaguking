@@ -63,7 +63,7 @@ describe('backupOfficial', () => {
       writeFileSync(join(source, 'pool.csv'), `v${day}\n`);
       run(Date.parse(`2026-12-0${day}T00:00:00+09:00`), 2);
     }
-    expect(readdirSync(dest).sort()).toEqual([`${BACKUP_PREFIX}20261203-000000`, `${BACKUP_PREFIX}20261204-000000`, 'my-other-files']);
+    expect(readdirSync(dest).sort()).toEqual(['my-other-files', `${BACKUP_PREFIX}20261203-000000`, `${BACKUP_PREFIX}20261204-000000`]);
   });
 
   it('저장소 안이나 저장소를 품은 폴더는 거절한다', () => {
