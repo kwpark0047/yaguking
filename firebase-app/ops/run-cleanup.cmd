@@ -7,6 +7,9 @@ cd /d "%~dp0.."
 if not exist ops\logs mkdir ops\logs
 rem Redirection goes first: "echo ... 0>> file" would redirect handle 0 and drop the exit code.
 >> ops\logs\cleanup.log echo [%date% %time%] start
+rem Backup: copy the git-ignored official pool and its scripts to a private folder outside the repo (ops/backup-official.mjs).
+rem Skipped quietly until YAGUKING_BACKUP_DIR or ops\official\backup.local.json names a folder (docs/deploy.md section 14).
+node ops\backup-official.mjs --if-configured >> ops\logs\cleanup.log 2>&1
 node ops\cleanup-cli.mjs --project=yaguking-bc25c --apply >> ops\logs\cleanup.log 2>&1
 >> ops\logs\cleanup.log echo [%date% %time%] cleanup exit %errorlevel%
 rem Admin: process queued admin tasks, then refresh the account copy (accountMirror) for the admin site.

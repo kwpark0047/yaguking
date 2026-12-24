@@ -22,4 +22,6 @@ ops/logs/
 # 오늘의 공식전 문항 풀 — **정답이 들어 있다.** 운영자 PC에만 둔다(공개 저장소에 올리면 공식전이 무너진다)
 ops/official/*.csv
 ops/official/*.local.mjs
+# 백업 폴더 설정(운영자 PC의 개인 경로) — ops/backup-official.mjs
+ops/official/*.local.json
 !ops/official/pool.example.csv

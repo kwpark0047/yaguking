@@ -3,6 +3,7 @@ import { loadEvents, saveDoubleDays, type EventsConfig } from '../data';
 import { ErrorText, PageTitle, StatCard, field, fmtTime, line, primary } from '../ui';
 
 const MAX_DOUBLE_DAYS = 31;
+const OFFICIAL_LOW_DAYS = 7; // 이보다 적게 남으면 경고(하루 5문항)
 const todayKst = () => new Date(Date.now() + 9 * 3_600_000).toISOString().slice(0, 10);
 
 /**
@@ -78,6 +79,13 @@ export function EventsPage() {
         />
         <StatCard label="출석 2배 날" value={`${days.length}일`} hint="그날 출석이 10점 → 20점" />
       </div>
+      {official && official.daysLeft < OFFICIAL_LOW_DAYS && (
+        <p role="alert" className="sticker p-3 text-sm font-semibold break-keep" style={{ color: 'var(--out)' }}>
+          {official.daysLeft === 0
+            ? '공식전 문항이 다음 출제분도 남지 않았어요. 운영자 PC의 ops/official/pool.csv에 문항을 더해 주세요(0시 작업이 오늘·내일 치를 만들어요).'
+            : `공식전 문항이 ${official.daysLeft}일 치만 남았어요. 0시 작업이 내일 치까지 미리 만들어서, 실제로는 하루 먼저 떨어져요 — ops/official/pool.csv에 문항을 더해 주세요.`}
+        </p>
+      )}
 
       <section aria-labelledby="double-title" className="sticker flex flex-col gap-3 p-4">
         <h2 id="double-title" className="font-semibold">

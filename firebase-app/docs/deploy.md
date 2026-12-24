@@ -308,9 +308,26 @@ git -C C:/kbo261023-ops pull --ff-only https://github.com/kwpark0047/yaguking.gi
 | 할 일 | 명령(운영 폴더 `C:kbo261023-opsirebase-app`) |
 |---|---|
 | 초안 올리기 | `node ops/admin-cli.mjs kbo-review --project=yaguking-bc25c --file=ops/official/<CSV> --date=YYYY-MM-DD` |
+| 여러 주 치 한 번에 올리기(2026-12-24부터) | 위 명령에 `--weeks=N` — CSV 문항을 앞에서부터 N묶음으로 똑같이 나눠 `--date`부터 7일 간격 날짜의 초안으로 올린다(예: 20문항 `--weeks=4` → 4주 치). 승인은 여전히 묶음마다 관리자 사이트에서. 7일이 지나면 칸이 비니 한 달에 한 번 올리고 미리 승인해 두면 된다 |
 | 공개 전 승인 묶음 바꾸기 | 위 명령에 `--replace`(공개 시각이 지난 묶음은 바꾸지 않는다) |
 | 승인 | 관리자 사이트 "어제의 퀴즈" — 새로고침 뒤 그 날짜 초안을 열어 정답·출처 확인 → 승인 |
 | 상태 보기(읽기만) | `node ops/official/peek-set.local.mjs YYYY-MM-DD`, 관리자 기록 `node ops/official/peek-logs.local.mjs` |
 | 화면 승인이 서버에 안 닿을 때 | 운영자가 요청하면 `node ops/official/approve-set.local.mjs YYYY-MM-DD`(초안·공개 전·정답 문서가 모두 있을 때만, 관리자 기록을 남긴다) |
 
 사실은 언론사·위키백과 등 **두 곳 이상**에서 대조하고 출처를 문항에 적는다. 문제은행·앞선 묶음과 같은 사실은 다시 쓰지 않는다.
+
+## 14. git 밖 운영 파일 백업(2026-12-24부터)
+
+공식전 문항 풀(`ops/official/pool.csv`, 정답 포함)과 그것을 만드는 `*.local.mjs`는 공개 저장소에 올리지 않아서 **운영 PC에만** 있다.
+PC가 고장 나면 함께 사라지므로 저장소 **밖** 개인 폴더에 매일 복사해 둔다(`ops/backup-official.mjs`).
+
+| 할 일 | 방법 |
+|---|---|
+| 백업 폴더 정하기(한 번) | USB·외장 디스크, 또는 **본인만 쓰는** OneDrive·Google Drive 동기화 폴더. 공유 폴더·저장소 안 폴더는 안 된다(스크립트가 저장소 안은 거절) |
+| 폴더 알려 주기(한 번) | 운영 폴더 `firebase-app\ops\official\backup.local.json`에 `{"to": "D:\\yaguking-backup", "keep": 30}` (git 밖 — `.gitignore`). 환경변수 `YAGUKING_BACKUP_DIR`도 된다. 예약 작업이 "암호를 저장하지 않음"으로 돌아 네트워크 드라이브는 못 쓸 수 있으니 이 PC의 디스크 경로로 |
+| 매일 | 0시 작업(`run-cleanup.cmd`) 첫 단계가 `node ops\backup-official.mjs --if-configured`. 폴더를 정하지 않았으면 조용히 건너뛴다 |
+| 문항을 더한 직후 | `node ops\backup-official.mjs` 한 번(손으로). 결과 JSON의 `written`·`folder`·`files` 확인 |
+| 결과 | `<폴더>\yaguking-official-YYYYMMDD-HHMMSS\` — 파일 + `manifest.json`(이름·크기·SHA-256). 바로 앞 백업과 같으면 새로 만들지 않고, 최근 `keep`개만 남긴다 |
+| 되살리기 | 가장 최근 백업 폴더의 파일을 운영 폴더 `firebase-app\ops\official\`로 복사 |
+
+로그(`ops/logs/cleanup.log`)에는 개수와 폴더 이름만 남는다. 미리 보기는 `--dry-run`.
