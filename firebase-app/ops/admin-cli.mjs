@@ -8,7 +8,7 @@
  *   node ops/admin-cli.mjs wallet --project=<id>                                  힌트 지갑의 모은 포인트 갱신(시작일 전에는 쓰지 않음)
  *   node ops/admin-cli.mjs official --project=<id> [--pool=<CSV>]                 오늘의 공식전 판정·출제·오래된 것 지우기(풀이 없으면 판정만)
  *   node ops/admin-cli.mjs monthly --project=<id>                                월간 등수 갱신·지난달 확정(docs/engagement-plan.md)
- *   node ops/admin-cli.mjs kbo-review --project=<id> --file=<CSV> --date=YYYY-MM-DD [--replace]  사람이 쓴 돌아보기 문항을 어제의 퀴즈 초안으로(승인은 관리자 화면, --replace는 공개 전 승인 묶음만)
+ *   node ops/admin-cli.mjs kbo-review --project=<id> --file=<CSV> --date=YYYY-MM-DD [--weeks=N] [--replace]  사람이 쓴 돌아보기 문항을 어제의 퀴즈 초안으로(--weeks=N이면 N묶음으로 나눠 7일 간격. 승인은 관리자 화면, --replace는 공개 전 승인 묶음만)
  *   node ops/admin-cli.mjs invites --project=<id>                                친구 초대 활동 확인·보너스 계산(지갑 작업보다 먼저)
  *   node ops/admin-cli.mjs invite-revoke --project=<id> --uid=<초대받은 회원>      부정으로 본 초대 보상 취소(관리자 기록)
  *   node ops/admin-cli.mjs squads --project=<id>                                 팀 정리·주간 리그 순위·지난주 확정 보너스(공식전 뒤, 지갑 작업보다 먼저)
@@ -34,7 +34,7 @@ import { runMonthly, runWallets } from './monthly.mjs';
 import { revokeInvite, runInvites } from './invite.mjs';
 import { hideSquad, listSquads, runSquads } from './squad.mjs';
 import { approveGuardian, expireGuardians, listGuardians } from './guardian.mjs';
-import { fixtureAdapter, importReviewSet, runKboPipeline, runKboStats } from './kbo.mjs';
+import { fixtureAdapter, importReviewSet, runKboPipeline, runKboStats, splitIntoSets } from './kbo.mjs';
 import { runNews, seedNews } from './news.mjs';
 import { runNewsFeed } from './newsFeed.mjs';
 import { answerWindowMs, bankIds, parsePool, runOfficial } from './official.mjs';
@@ -155,7 +155,17 @@ if (command === 'set-admin') {
   const { questions, problems } = parsePool(readFileSync(file, 'utf8'), bankIds());
   for (const problem of problems) console.error(`문항: ${problem}`);
   if (problems.length > 0) process.exit(1);
-  console.log(JSON.stringify(await importReviewSet({ db, setId: arg('date'), questions, replace: process.argv.includes('--replace') })));
+  // --weeks=N: 문항을 N묶음으로 나눠 --date부터 7일 간격으로 초안을 올린다(한 달 치를 한 번에). 승인은 묶음마다 관리자 사이트에서
+  let sets;
+  try {
+    sets = splitIntoSets(questions, arg('date') ?? '', Number(arg('weeks') ?? 1));
+  } catch (error) {
+    console.error(error.message);
+    process.exit(1);
+  }
+  for (const set of sets) {
+    console.log(JSON.stringify(await importReviewSet({ db, setId: set.setId, questions: set.questions, replace: process.argv.includes('--replace') })));
+  }
 } else if (command === 'kbo-stats') {
   console.log(JSON.stringify(await runKboStats({ db, auth })));
 } else if (command === 'kbo') {

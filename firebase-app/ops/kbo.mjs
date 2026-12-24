@@ -533,6 +533,20 @@ export async function runKboStats({ db, auth, now = Date.now() }) {
 // ── 사람이 쓴 묶음(시즌 돌아보기) 올리기 ──────────────────────────────
 
 /**
+ * 한 CSV를 며칠 간격(기본 7일 — 비시즌 주 1묶음)의 여러 묶음으로 나눈다. 파일 순서대로 앞에서부터 같은 수씩.
+ * 운영자가 한 달 치를 한 번에 초안으로 올리고(admin-cli kbo-review --weeks=N), 관리자 사이트에서 묶음마다 승인한다.
+ */
+export function splitIntoSets(questions, startDate, sets = 1, everyDays = 7) {
+  if (!isDate(startDate)) throw new Error('--date=YYYY-MM-DD');
+  if (!Number.isInteger(sets) || sets < 1 || sets > 12) throw new Error('--weeks는 1~12');
+  if (!Number.isInteger(everyDays) || everyDays < 1) throw new Error('간격은 1일 이상');
+  if (questions.length % sets !== 0) throw new Error(`문항 ${questions.length}개는 ${sets}묶음으로 똑같이 나뉘지 않습니다`);
+  const per = questions.length / sets;
+  if (per < 1 || per > 10) throw new Error('묶음 하나에 문항은 1~10개');
+  return Array.from({ length: sets }, (_, index) => ({ setId: addDays(startDate, index * everyDays), questions: questions.slice(index * per, (index + 1) * per) }));
+}
+
+/**
  * 공식전 문항 풀과 같은 CSV(ops/official/*.csv — git 밖, 정답 포함)를 "어제의 퀴즈" 묶음 **초안**으로 올린다.
  * 관리자가 관리자 사이트 "어제의 퀴즈"에서 정답·출처를 확인하고 승인해야 열린다. 승인된 묶음은 덮어쓰지 않는다.
  * 문항 확인·보기 섞기는 공식전 풀과 같은 parsePool(앱 문제은행과 같은 본문은 거절 — 정답이 이미 공개됨).

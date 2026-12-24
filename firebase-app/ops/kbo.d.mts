@@ -7,6 +7,7 @@ export const KBO_DEFAULT_TOTAL: number;
 export const KBO_ATTEMPT_RETENTION_DAYS: number;
 export function kstDateOf(ms: number): string;
 export function addDays(date: string, days: number): string;
+export function splitIntoSets<T>(questions: T[], startDate: string, sets?: number, everyDays?: number): { setId: string; questions: T[] }[];
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- 원자료와 문서 모양은 테스트에서 칸만 확인한다 */
 export function normalizeGame(raw: Record<string, unknown>): any;

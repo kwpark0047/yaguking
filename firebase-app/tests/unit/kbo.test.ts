@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { KBO_ATTEMPT_RETENTION_DAYS as OPS_RETENTION, KBO_TEAMS, addDays, candidatesOf, checkGame, dedupeGames, difficultyPlan, documentProblem, gameHash, generateSet, normalizeGame, summarizeAttempts } from '../../ops/kbo.mjs';
+import { KBO_ATTEMPT_RETENTION_DAYS as OPS_RETENTION, KBO_TEAMS, addDays, candidatesOf, checkGame, dedupeGames, difficultyPlan, documentProblem, gameHash, generateSet, normalizeGame, splitIntoSets, summarizeAttempts } from '../../ops/kbo.mjs';
 import { KBO_PRIVACY_EFFECTIVE, PRIVACY_VERSIONS, versionInForce } from '@/content/privacy';
 import { KBO_ATTEMPT_RETENTION_DAYS, KBO_QUIZ_START, pickLatest, setIdDaysBefore, currentSetId, dateLabel, headlineOf, kboQuestionProblem, nextSetId, previousSetId, publishAtOf } from '@/lib/kbo/set';
 import { TEAMS } from '@/content/teams';
@@ -275,5 +275,26 @@ describe('최근 7일 묶음 고르기', () => {
   it('날짜 거꾸로 세기', () => {
     expect(setIdDaysBefore('2026-12-01', 1)).toBe('2026-11-30');
     expect(setIdDaysBefore('2026-11-20', 6)).toBe('2026-11-14');
+  });
+});
+
+describe('여러 주 묶음 나누기(kbo-review --weeks)', () => {
+  const items = Array.from({ length: 20 }, (_, index) => index);
+
+  it('파일 순서대로 같은 수씩, 7일 간격 날짜로 나눈다', () => {
+    const sets = splitIntoSets(items, '2026-12-31', 4);
+    expect(sets.map((set) => set.setId)).toEqual(['2026-12-31', '2027-01-07', '2027-01-14', '2027-01-21']);
+    expect(sets[1]?.questions).toEqual([5, 6, 7, 8, 9]);
+  });
+
+  it('기본은 한 묶음', () => {
+    expect(splitIntoSets(items.slice(0, 5), '2026-12-31')).toEqual([{ setId: '2026-12-31', questions: [0, 1, 2, 3, 4] }]);
+  });
+
+  it('똑같이 안 나뉘거나 묶음이 10문항을 넘거나 날짜가 틀리면 아무것도 올리지 않는다', () => {
+    expect(() => splitIntoSets(items, '2026-12-31', 3)).toThrow(/똑같이/);
+    expect(() => splitIntoSets(items, '2026-12-31', 1)).toThrow(/1~10/);
+    expect(() => splitIntoSets(items, '12/31', 4)).toThrow(/YYYY-MM-DD/);
+    expect(() => splitIntoSets(items, '2026-12-31', 0)).toThrow(/1~12/);
   });
 });
